@@ -30,15 +30,7 @@
   </section>
   <section id="outside" class="section outside-section" aria-labelledby="outside-title">
     <div class="section-heading"><h2 id="outside-title">Outside the keyboard</h2></div>
-    <ul class="race-list">
-      {{ range .Site.Data.races }}
-      <li>{{ if .url }}<a class="race-entry" href="{{ .url }}">{{ else }}<div class="race-entry">{{ end }}
-        <div class="race-name"><h3>{{ .name }}</h3><span>{{ .type }}{{ if .url }} <span class="race-source">View result</span>{{ end }}</span></div>
-        <span class="race-year">{{ .year }}</span>
-        {{ if .upcoming }}<span class="race-coming">Coming soon</span>{{ else }}<span class="race-result"><time datetime="{{ .duration }}">{{ .time }}</time><small>{{ .timeLabel }}</small></span>{{ end }}
-      {{ if .url }}</a>{{ else }}</div>{{ end }}</li>
-      {{ end }}
-    </ul>
+    {{ partial "race-map.html" . }}
   </section>
 </div>
 {{ end }}

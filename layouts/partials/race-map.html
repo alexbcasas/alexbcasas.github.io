@@ -1,0 +1,29 @@
+<div class="race-atlas" data-race-atlas>
+  <div class="race-map-area">
+    <p class="race-map-intro" id="race-map-help">Pick a city. See the finish.</p>
+    <div class="race-map-viewport" data-map-viewport tabindex="0" role="region" aria-label="Race locations in Spain" aria-describedby="race-map-help">
+      <div class="race-map-world" data-map-world>
+        <img class="race-map-geography" src="{{ "images/race-map-iberia.svg" | relURL }}" width="1000" height="800" alt="" draggable="false">
+        {{ range .Site.Data.race_locations }}
+        <a class="race-map-pin pin-{{ .id }}" href="#races-{{ .id }}" data-map-city="{{ .id }}" aria-controls="races-{{ .id }}" style="left:{{ .x }}%;top:{{ .y }}%"><span class="map-pin-dot" aria-hidden="true"></span><span class="map-pin-label">{{ .name }}{{ $count := len (where $.Site.Data.races "location" .id) }}{{ if gt $count 1 }} <span class="map-pin-count">{{ $count }}</span>{{ end }}</span></a>
+        {{ end }}
+      </div>
+      <div class="race-map-controls" data-map-controls aria-label="Map controls" hidden><button type="button" data-map-zoom="in" aria-label="Zoom in">+</button><button type="button" data-map-zoom="out" aria-label="Zoom out">−</button><button type="button" data-map-reset>All cities</button></div>
+    </div>
+    <p class="race-map-caption">City locations, not race routes. <a href="https://www.naturalearthdata.com/">Map data: Natural Earth</a></p>
+  </div>
+  <div class="race-map-results">
+    <p class="visually-hidden" data-map-status role="status" aria-live="polite"></p>
+    {{ range .Site.Data.race_locations }}
+    <section class="race-city-results" id="races-{{ .id }}" data-city-results="{{ .id }}" aria-labelledby="city-title-{{ .id }}">
+      <h3 id="city-title-{{ .id }}">{{ .name }}</h3>
+      <ul class="race-list">{{ range where $.Site.Data.races "location" .id }}
+        <li><div class="race-entry">
+          <div class="race-name"><h4>{{ .name }}</h4><span>{{ .type }}{{ with .year }} · {{ . }}{{ end }}</span></div>
+          {{ if .upcoming }}<p class="race-coming">Coming soon</p>{{ else }}<div class="race-result"><time datetime="{{ .duration }}">{{ .time }}</time><small>{{ .timeLabel }}</small></div><a class="race-source" href="{{ .url }}">View result</a>{{ end }}
+        </div></li>
+      {{ end }}</ul>
+    </section>
+    {{ end }}
+  </div>
+</div>

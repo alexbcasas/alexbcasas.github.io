@@ -17,7 +17,7 @@
   <link rel="preload" href="{{ "fonts/bricolage-grotesque-bold.ttf" | relURL }}" as="font" type="font/ttf" crossorigin>
   {{ $rules := resources.Get "css/portfolio.css" }}
   {{ $rules = resources.FromString "css/rules.css" (replaceRE `(?m)^@import[^;]+;\s*` "" $rules.Content) }}
-  {{ $css := slice (resources.Get "css/tokens.css") (resources.Get "css/base.css") $rules | resources.Concat "css/portfolio.css" | minify | fingerprint }}
+  {{ $css := slice (resources.Get "css/tokens.css") (resources.Get "css/base.css") $rules (resources.Get "css/race-map.css") | resources.Concat "css/portfolio.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
   {{ range .AlternativeOutputFormats }}<link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .RelPermalink }}" title="Alex Bean">{{ end }}
 </head>
@@ -35,5 +35,6 @@
   <footer class="site-footer shell"><a href="{{ .Site.Home.RelPermalink }}">Alex Bean<span class="accent">.</span></a><span>Source on <a href="{{ .Site.Data.profile.github }}">GitHub</a>.</span><a href="#main">Back to top</a></footer>
   {{ $js := resources.Get "js/portfolio.js" | minify | fingerprint }}
   <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+  {{ if .IsHome }}{{ $map := resources.Get "js/race-map.js" | minify | fingerprint }}<script src="{{ $map.RelPermalink }}" integrity="{{ $map.Data.Integrity }}" defer></script>{{ end }}
 </body>
 </html>

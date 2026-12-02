@@ -1,0 +1,34 @@
+[
+  {
+    "id": "barcelona",
+    "name": "Barcelona",
+    "longitude": 2.181424,
+    "latitude": 41.385245,
+    "x": 84.01,
+    "y": 42.762
+  },
+  {
+    "id": "valencia",
+    "name": "Valencia",
+    "longitude": -0.401958,
+    "latitude": 39.486963,
+    "x": 66.193,
+    "y": 64.265
+  },
+  {
+    "id": "seville",
+    "name": "Seville",
+    "longitude": -5.980007,
+    "latitude": 37.405015,
+    "x": 27.724,
+    "y": 87.184
+  },
+  {
+    "id": "san-sebastian",
+    "name": "San Sebastián",
+    "longitude": -1.979993,
+    "latitude": 43.320391,
+    "x": 55.31,
+    "y": 20.185
+  }
+]

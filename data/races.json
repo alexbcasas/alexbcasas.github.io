@@ -2,7 +2,8 @@
   {
     "name": "Valencia Marathon",
     "type": "Marathon",
-    "upcoming": true
+    "upcoming": true,
+    "location": "valencia"
   },
   {
     "name": "HYROX Barcelona",
@@ -11,7 +12,8 @@
     "time": "1:18:48",
     "duration": "PT1H18M48S",
     "timeLabel": "Overall time",
-    "url": "https://results.hyrox.com/season-8/?content=detail&event=H_LR3MS4JI160B&idp=LR3MS4JI502D8F"
+    "url": "https://results.hyrox.com/season-8/?content=detail&event=H_LR3MS4JI160B&idp=LR3MS4JI502D8F",
+    "location": "barcelona"
   },
   {
     "name": "Barcelona Half Marathon",
@@ -20,7 +22,8 @@
     "time": "1:40:57",
     "duration": "PT1H40M57S",
     "timeLabel": "Chip time",
-    "url": "https://sportmaniacs.com/es/races/hyundai-mitja-marato-barcelona-2026-by-brooks/6991b894-62c8-476a-999a-4ee1ac1f2dba/rankings#/ranking/69663e38-2368-447c-b57d-4cfbac1f2038/Mitja/participant/19489"
+    "url": "https://sportmaniacs.com/es/races/hyundai-mitja-marato-barcelona-2026-by-brooks/6991b894-62c8-476a-999a-4ee1ac1f2dba/rankings#/ranking/69663e38-2368-447c-b57d-4cfbac1f2038/Mitja/participant/19489",
+    "location": "barcelona"
   },
   {
     "name": "Seville Half Marathon",
@@ -29,7 +32,8 @@
     "time": "1:42:19",
     "duration": "PT1H42M19S",
     "timeLabel": "Chip time",
-    "url": "https://sportmaniacs.com/es/races/medio-maratn-de-sevilla-2026/697614b3-f87c-4309-9cae-bb59ac1f2621/results#rankings"
+    "url": "https://sportmaniacs.com/es/races/medio-maratn-de-sevilla-2026/697614b3-f87c-4309-9cae-bb59ac1f2621/results#rankings",
+    "location": "seville"
   },
   {
     "name": "Behobia-San Sebastián",
@@ -38,6 +42,7 @@
     "time": "1:32:01",
     "duration": "PT1H32M1S",
     "timeLabel": "Finish time",
-    "url": "https://clasificacion.behobia-sansebastian.com/oficial.php?lang=es&accion=buscar&tipo=1&ano=&categoria=SENIOR+M&sexo=&nombre=&apellido=&localidad=&dorsal=&paginacion=34080&siguiente=1"
+    "url": "https://clasificacion.behobia-sansebastian.com/oficial.php?lang=es&accion=buscar&tipo=1&ano=&categoria=SENIOR+M&sexo=&nombre=&apellido=&localidad=&dorsal=&paginacion=34080&siguiente=1",
+    "location": "san-sebastian"
   }
 ]

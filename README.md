@@ -60,3 +60,5 @@ Motion uses native CSS and a small IntersectionObserver fallback: staggered name
 The current landing page is a personal profile: Work, Open source projects, Talks and workshops, and Outside the keyboard. Lona remains in the current-role history and hero; its separate showcase section was removed. The identity-wallet showcase and consulting-style closing section were removed at Alex’s request. Parity and GIRT use official company logo assets.
 
 Project selection supports touch, click and Left/Right/Home/End keys. With JavaScript disabled, all projects remain visible. Sticky navigation tracks the current section and page progress. Reduced motion keeps the same content and controls without transitions. See `docs/interaction-direction.md` for the requested landing-page-design skill application.
+
+The Outside section now has an interactive city map. `data/races.json` assigns each event to a location in `data/race_locations.json`; `static/images/race-map-iberia.svg` is the local basemap. Details and geographic data sources are in `docs/race-sources.md`. Markers show cities rather than race courses. All results remain visible without JavaScript.

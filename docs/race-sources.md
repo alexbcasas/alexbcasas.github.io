@@ -16,3 +16,18 @@ Barcelona’s participant detail was read in the public Sportmaniacs browser wid
 
 - Parity: [official light logo](https://www.parity.io/img/logos/parity_logo_light.svg), referenced by the footer of parity.io. The standalone mark uses the symbol path from that SVG; the full source SVG is retained.
 - GIRT Mobile: [official logo asset](https://www.girtmobile.com/wp-content/uploads/2018/08/cropped-GIRT_logo_512-square.png), found in GIRT’s public WordPress media library. Hugo crops its transparent square canvas and produces a small optimized image for the work row.
+
+## Interactive city map
+
+The landing page uses its own self-contained map, inspired by PamPam's city/spot interaction. It does not create an account or embed a PamPam service. PamPam's [pricing page](https://www.pampam.city/pricing) places general website embeds on its Business tier (checked 2 December 2026).
+
+Geography: [Natural Earth 1:50m country outlines](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson), projected to a local SVG. City coordinates: [Natural Earth populated places](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_populated_places_simple.geojson). Both datasets are [public domain](https://www.naturalearthdata.com/about/terms-of-use/). The map is 25KB and makes no external tile, font or geolocation requests.
+
+| Marker | Longitude | Latitude |
+| --- | --- | --- |
+| Barcelona | 2.181424 | 41.385245 |
+| Valencia | -0.401958 | 39.486963 |
+| Seville | -5.980007 | 37.405015 |
+| San Sebastián | -1.979993 | 43.320391 |
+
+Markers show approximate city locations, not start lines, HYROX venues or race routes. Behobia's finish city is San Sebastián. There are no invented courses or GPX tracks. Barcelona groups the two supplied events; Valencia still has no finish time. Original result links and the distinctions between chip, overall and published finish time are retained.
