@@ -76,3 +76,7 @@ Observed the live reference in a browser, including its cursor-responsive portra
 The hero now leads with 10+ years and R0GUE co-founder experience, followed by wallets, trading products and blockchain infrastructure. Pop CLI's 114 GitHub stars are an explicitly dated snapshot. Paseo's co-lead maintainer role stays visible in the selector and its network impact uses the same featured layout. The Lona hero caption and all published 25,000-user statements were removed. Homepage talks omit dates; the archive retains all 19 dates. Valencia shows the verified 6 December 2026 date and Upcoming, with the finish time left for a verified post-race update. See [content evidence](content-evidence.md).
 
 Generated-file browser checks pass for the revised copy, removed claims, project evidence, talk dates, Valencia status and all three project selections at seven widths. No server was started.
+
+## Simplified company history
+
+Removed the separate “Co-created Pop CLI. Co-lead maintainer of Paseo.” hero line. Work is now a semantic static list with five roles, logos, companies, dates and durations. Removed the plus icons, disclosure behavior, descriptions and nested product links. The original source data is retained for a future revision. Mobile/desktop rendering and generated links pass; no server was started.

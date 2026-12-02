@@ -74,7 +74,6 @@
   addEventListener('scroll', queuePosition, { passive: true });
   addEventListener('resize', queuePosition);
   addEventListener('load', queuePosition);
-  document.addEventListener('toggle', queuePosition, true);
   updatePosition();
 
   document.querySelectorAll('[data-project-explorer]').forEach(explorer => {

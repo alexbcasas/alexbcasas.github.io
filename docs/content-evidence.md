@@ -4,7 +4,7 @@ Updated 2 December 2026 at Alex's request.
 
 ## Hero and Lona
 
-The hero now identifies 10+ years building software, R0GUE co-founder experience, wallets, trading products and blockchain infrastructure, with Rust and TypeScript. The footer names co-creation of Pop CLI and co-lead maintenance of Paseo. These are supplied career facts. The previous “Currently building / Lona at Mindsight Ventures” caption and every published 25,000-user claim were removed, including Work, About and the legacy Lona page. The current Lona job remains in Work.
+The hero now identifies 10+ years building software, R0GUE co-founder experience, wallets, trading products and blockchain infrastructure, with Rust and TypeScript. These are supplied career facts. The previous “Currently building / Lona at Mindsight Ventures” caption and every published 25,000-user claim were removed, including Work, About and the legacy Lona page. The current Lona job remains in Work. At Alex’s later request, Work is now a static list of roles, company logos and dates, without descriptions or expand controls. The separate hero line naming Pop CLI and Paseo was removed.
 
 ## Project evidence
 
