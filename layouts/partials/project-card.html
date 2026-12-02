@@ -1,16 +1,9 @@
 <a class="project-card project-{{ .Params.visual }}" href="{{ .Params.externalLink }}">
-  <div class="project-visual"{{ if ne .Params.visual "lona" }} aria-hidden="true"{{ end }}>
-    {{ if eq .Params.visual "lona" }}<div class="project-evidence"><p class="project-number">25,000+</p><p>registered Lona users</p></div>
-    {{ else if .Params.logo }}<img src="{{ printf "images/brands/%s" .Params.logo | relURL }}" width="{{ if eq .Params.visual "ink" }}306{{ else }}212{{ end }}" height="{{ if eq .Params.visual "ink" }}152{{ else }}66{{ end }}" alt="" loading="lazy">
-    {{ end }}
-  </div>
+  <div class="project-visual" aria-hidden="true">{{ with .Params.logo }}<img src="{{ printf "images/brands/%s" . | relURL }}" width="{{ if eq $.Params.visual "ink" }}306{{ else }}212{{ end }}" height="{{ if eq $.Params.visual "ink" }}152{{ else }}66{{ end }}" alt="" loading="lazy">{{ end }}</div>
   <div class="project-copy">
-    <div class="project-title">{{ if eq .Params.visual "lona" }}<h2 id="lona-title">{{ .Title }}</h2>{{ else }}<h3>{{ .Title }}</h3>{{ end }}<span>{{ if eq .Params.visual "lona" }}Tech Lead{{ else if eq .Params.visual "pop-cli" }}Co-creator{{ else if eq .Params.visual "paseo" }}Co-lead maintainer{{ else if eq .Params.visual "ink" }}Contributor{{ else }}{{ .Params.role }}{{ end }}</span></div>
-    <p class="project-summary">{{ if eq .Params.visual "lona" }}Creating, backtesting and validating trading strategies. Leading engineering at Mindsight Ventures.
-    {{ else if eq .Params.visual "pop-cli" }}Build, test and deploy Polkadot chains and smart contracts.
-    {{ else if eq .Params.visual "paseo" }}Polkadot’s community testnet for chains, infrastructure and runtime upgrades.
-    {{ else if eq .Params.visual "ink" }}Developer tooling, onboarding resources and ecosystem support for Rust smart contracts.
-    {{ else }}{{ .Description }}{{ end }}</p>
+    <div class="project-title"><h3>{{ .Title }}</h3><span>{{ .Params.role }}</span></div>
+    {{ with .Params.impact }}<div class="project-impact"><strong>{{ . }}</strong>{{ with $.Params.impactNote }}<small>{{ . }}</small>{{ end }}</div>{{ end }}
+    <p class="project-summary">{{ .Description }}</p>
     <div class="tags">{{ range .Params.tags }}<span>{{ . }}</span>{{ end }}</div>
   </div>
 </a>

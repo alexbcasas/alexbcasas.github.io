@@ -1,7 +1,8 @@
 ---
 title: "Paseo"
-impact: "A proving ground for Polkadot."
-description: "Co-lead maintainer of the community testnet where teams test chains and runtime upgrades before production."
+impact: "Polkadot’s community testnet"
+selectorNote: "Co-lead maintainer"
+description: "Co-lead maintenance of the network where Polkadot teams test chains, infrastructure and runtime upgrades before production."
 externalLink: "https://www.paseo.site/"
 tags: ["Polkadot SDK", "Infrastructure"]
 weight: 3

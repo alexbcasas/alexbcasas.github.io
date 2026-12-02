@@ -20,7 +20,7 @@
       <ul class="race-list">{{ range where $.Site.Data.races "location" .id }}
         <li><div class="race-entry">
           <div class="race-name"><h4>{{ .name }}</h4><span>{{ .type }}{{ with .year }} · {{ . }}{{ end }}</span></div>
-          {{ if .upcoming }}<p class="race-coming">Coming soon</p>{{ else }}<div class="race-result"><time datetime="{{ .duration }}">{{ .time }}</time><small>{{ .timeLabel }}</small></div><a class="race-source" href="{{ .url }}">View result</a>{{ end }}
+          {{ if .upcoming }}<p class="race-coming">{{ with .date }}<time datetime="{{ . }}">{{ time.Format "2 Jan 2006" . }}</time> · {{ end }}Upcoming</p>{{ else }}<div class="race-result"><time datetime="{{ .duration }}">{{ .time }}</time><small>{{ .timeLabel }}</small></div><a class="race-source" href="{{ .url }}">View result</a>{{ end }}
         </div></li>
       {{ end }}</ul>
     </section>

@@ -108,7 +108,7 @@
           { opacity: .35, transform: `translateX(${direction * 20}px)` },
           { opacity: 1, transform: 'none' }
         ], { duration: 420, easing: 'cubic-bezier(.16, 1, .3, 1)' });
-        panels[index].querySelectorAll('.project-title, .project-summary, .tags').forEach((part, i) => {
+        panels[index].querySelectorAll('.project-title, .project-impact, .project-summary, .tags').forEach((part, i) => {
           part.animate([
             { opacity: .2, transform: 'translateY(10px)' },
             { opacity: 1, transform: 'none' }

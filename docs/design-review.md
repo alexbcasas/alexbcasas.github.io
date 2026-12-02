@@ -70,3 +70,9 @@ Selection supports touch, click, Tab/Enter/Space and live result announcements. 
 ## Motion study from juanmi.dev
 
 Observed the live reference in a browser, including its cursor-responsive portrait and blur-to-focus headings. Adapted those behaviors to the existing orange poster layout using bounded CSS perspective, event-driven pointer updates and finite heading/project animations. No reference assets or code were copied. The map stays intact. See [motion study and validation](motion-reference.md) and the [12-second browser recording](screenshots/motion-preview.webm).
+
+## Recruiter evidence and content corrections
+
+The hero now leads with 10+ years and R0GUE co-founder experience, followed by wallets, trading products and blockchain infrastructure. Pop CLI's 114 GitHub stars are an explicitly dated snapshot. Paseo's co-lead maintainer role stays visible in the selector and its network impact uses the same featured layout. The Lona hero caption and all published 25,000-user statements were removed. Homepage talks omit dates; the archive retains all 19 dates. Valencia shows the verified 6 December 2026 date and Upcoming, with the finish time left for a verified post-race update. See [content evidence](content-evidence.md).
+
+Generated-file browser checks pass for the revised copy, removed claims, project evidence, talk dates, Valencia status and all three project selections at seven widths. No server was started.

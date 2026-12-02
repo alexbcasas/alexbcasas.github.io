@@ -4,7 +4,7 @@ Checked against the supplied links and the official result providers on 2 Decemb
 
 | Event | Published result used | Source |
 | --- | --- | --- |
-| Valencia Marathon | Coming soon | User supplied the upcoming event. No finish time, date or registration claim added. |
+| Valencia Marathon | Upcoming, 6 Dec 2026 | Date verified in the [official regulations](https://www.valenciaciudaddelrunning.com/maraton/reglamento-maraton-valencia/). No finish time or registration claim added. |
 | HYROX Barcelona 2026 | Overall time 1:18:48 | [Official HYROX athlete result](https://results.hyrox.com/season-8/?content=detail&event=H_LR3MS4JI160B&idp=LR3MS4JI502D8F), bib 102047, HYROX Friday. |
 | Barcelona Half Marathon 2026 | Chip time 1:40:57 | [Official Sportmaniacs athlete result](https://sportmaniacs.com/es/races/hyundai-mitja-marato-barcelona-2026-by-brooks/6991b894-62c8-476a-999a-4ee1ac1f2dba/rankings#/ranking/69663e38-2368-447c-b57d-4cfbac1f2038/Mitja/participant/19489), bib 19489. Gun time is 1:41:26. |
 | Seville Half Marathon 2026 | Chip time 1:42:19 | [Official Sportmaniacs classification](https://sportmaniacs.com/es/races/medio-maratn-de-sevilla-2026/697614b3-f87c-4309-9cae-bb59ac1f2621/results#rankings), bib 7908. Gun time is 1:45:00. |

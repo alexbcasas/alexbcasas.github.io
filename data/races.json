@@ -3,7 +3,9 @@
     "name": "Valencia Marathon",
     "type": "Marathon",
     "upcoming": true,
-    "location": "valencia"
+    "location": "valencia",
+    "date": "2026-12-06",
+    "year": 2026
   },
   {
     "name": "HYROX Barcelona",
