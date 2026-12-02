@@ -12,13 +12,13 @@ Use Hugo **0.155.3 extended**, matching GitHub Actions:
 hugo server --disableFastRender
 ```
 
-Open the URL Hugo prints, including `/AlexD10S.github.io/` when present.
+Open `http://localhost:1313/`. The site uses the root path in local preview and at `https://alexbcasas.github.io/`.
 
 For a production build and validation:
 
 ```sh
 hugo --minify
-python3 scripts/check-links.py --public-dir public --base-url https://alexbcasas.github.io/AlexD10S.github.io/
+python3 scripts/check-links.py --public-dir public --base-url https://alexbcasas.github.io/
 ```
 
 The validator checks generated internal links, fragments, images, stylesheets, scripts, fonts and the absence of a stale CNAME. It runs before Pages uploads the build.

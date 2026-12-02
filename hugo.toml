@@ -1,5 +1,5 @@
 # GitHub Pages overrides this from its current repository/domain configuration.
-baseURL = "https://alexbcasas.github.io/AlexD10S.github.io/"
+baseURL = "https://alexbcasas.github.io/"
 title = "Alex Bean"
 languageCode = "en"
 defaultContentLanguage = "en"
