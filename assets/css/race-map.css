@@ -27,7 +27,7 @@
 .race-city-results + .race-city-results { margin-top: var(--space-xl); }
 .race-atlas.is-interactive .race-city-results { margin-top: 0; }
 .race-city-results > h3 { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: 700; margin-bottom: var(--space-lg); }
-.race-atlas .race-list { display: block; }
+.race-atlas .race-list { display: block; list-style: none; padding: 0; margin: 0; }
 .race-atlas .race-list > li { padding: var(--space-lg) 0; border-right: 0; border-bottom: 1px solid var(--color-rule); }
 .race-atlas .race-list > li:first-child { padding-top: 0; }
 .race-atlas .race-list > li:last-child { padding-bottom: 0; border-bottom: 0; }
@@ -54,7 +54,7 @@
   .race-map-controls button { padding: 0 8px; }
   .map-pin-label { font-size: 14px; padding-inline: 5px; }
   .pin-barcelona .map-pin-label { transform: translateX(-12%); }
-  .race-atlas .race-list { display: block; }
+  .race-atlas .race-list { display: block; list-style: none; padding: 0; margin: 0; }
   .race-atlas .race-list > li { padding-block: var(--space-lg); border-bottom: 1px solid var(--color-rule); }
   .race-atlas .race-list > li:first-child { padding-top: 0; }
   .race-atlas .race-list > li:last-child { padding-bottom: 0; border: 0; }
