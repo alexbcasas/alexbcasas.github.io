@@ -1,0 +1,24 @@
+{
+  "scanned": "2026-12-02",
+  "findings": {
+    "fonts": "Space Grotesk and DM Sans, assets/css/portfolio.css:1 before redesign; self-hosted fonts in static/fonts",
+    "palette": "Existing charcoal and lime in assets/css/portfolio.css:2 before redesign",
+    "motion": "Native CSS and assets/js/portfolio.js; no framework or motion library",
+    "framework": "Hugo 0.155.3, hugo.toml and .github/workflows/hugo.yaml",
+    "material": "data/work.json verified dates; 10+ years, Rust 4+ years and 25,000+ users from original brief/CV; official product logos in static/images/brands"
+  },
+  "preserve": [
+    "dark palette",
+    "fonts",
+    "all routes and destinations",
+    "R0GUE project hierarchy",
+    "LinkedIn contact"
+  ],
+  "introduce": [
+    "token scale",
+    "name-led hero",
+    "fact-led typography",
+    "native entrance and scroll motion",
+    "Hallmark audit"
+  ]
+}

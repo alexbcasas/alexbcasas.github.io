@@ -1,0 +1,18 @@
+:root {
+  color-scheme: dark;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: .8125rem; --text-sm: .875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display: clamp(5rem, 16.4vw, 14rem); --text-display-s: clamp(2.5rem, 5vw, 4.5rem); --text-section: clamp(2rem, 3.8vw, 3.5rem); --text-title: clamp(1.5rem, 2.1vw, 2rem); --text-lead: clamp(1.5rem, 2.5vw, 2.25rem);
+  --color-paper: oklch(18% .009 133); --color-paper-2: oklch(23% .012 133); --color-paper-3: oklch(29% .015 133);
+  --color-ink: oklch(95% .012 105); --color-ink-2: oklch(84% .012 115); --color-muted: oklch(72% .017 125); --color-rule: oklch(37% .017 133);
+  --color-accent: oklch(90% .18 126); --color-accent-ink: var(--color-paper); --color-focus: var(--color-accent); --color-logo-paper: oklch(95% .012 105); --color-logo-ink: var(--color-paper);
+  --color-error: oklch(75% .14 27); --color-success: var(--color-accent);
+  --font-display: 'Space Grotesk', sans-serif; --font-body: 'DM Sans', sans-serif; --font-outlier: ui-monospace, SFMono-Regular, monospace;
+  --display-weight: 500; --tracking-display: -.045em; --container: 1280px; --gutter: 48px; --gap-columns: 40px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --radius-card: 4px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --ease-out: cubic-bezier(.16, 1, .3, 1); --ease-in: cubic-bezier(.7, 0, .84, 0); --ease-in-out: cubic-bezier(.65, 0, .35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms; --dur-entrance: 600ms;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+}
+@font-face { font-family: 'Space Grotesk'; src: url('../fonts/space-grotesk-latin.woff2') format('woff2'); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: 'DM Sans'; src: url('../fonts/dm-sans-latin.woff2') format('woff2'); font-weight: 100 1000; font-display: swap; }

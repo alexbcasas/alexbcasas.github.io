@@ -15,7 +15,9 @@
   <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
   <link rel="apple-touch-icon" href="{{ "icon-192x192.png" | relURL }}">
   <link rel="preload" href="{{ "fonts/space-grotesk-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
-  {{ $css := resources.Get "css/portfolio.css" | minify | fingerprint }}
+  {{ $rules := resources.Get "css/portfolio.css" }}
+  {{ $rules = resources.FromString "css/rules.css" (replaceRE `(?m)^@import[^;]+;\s*` "" $rules.Content) }}
+  {{ $css := slice (resources.Get "css/tokens.css") (resources.Get "css/base.css") $rules | resources.Concat "css/portfolio.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
   {{ range .AlternativeOutputFormats }}<link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .RelPermalink }}" title="Alex Bean">{{ end }}
 </head>
@@ -29,7 +31,7 @@
     <a class="header-contact" href="{{ .Site.Data.profile.linkedin }}">Let’s talk<span aria-hidden="true"> +</span></a>
   </header>
   <main id="main">{{ block "content" . }}{{ end }}</main>
-  <footer class="site-footer shell"><a href="{{ .Site.Home.RelPermalink }}">Alex Bean<span class="accent">.</span></a><span>Built with care. Shared on <a href="{{ .Site.Data.profile.github }}">GitHub</a>.</span><a href="#main">Back to top</a></footer>
+  <footer class="site-footer shell"><a href="{{ .Site.Home.RelPermalink }}">Alex Bean<span class="accent">.</span></a><span>Source on <a href="{{ .Site.Data.profile.github }}">GitHub</a>.</span><a href="#main">Back to top</a></footer>
   {{ $js := resources.Get "js/portfolio.js" | minify | fingerprint }}
   <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
 </body>

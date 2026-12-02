@@ -2,7 +2,9 @@
 
 Custom Hugo site. No theme, Node packages, external fonts, or client framework is required to build it.
 
-Private review: https://alex-bean-portfolio-review.alejandrobeancasas.chatgpt.site
+Earlier review snapshot: https://alex-bean-portfolio-review.alejandrobeancasas.chatgpt.site
+
+The current Hallmark redesign is local pending review. Run `hugo server` to see its animations at `http://localhost:1313/`. No repository rename, merge or GitHub Pages deployment has been performed.
 
 ## Preview and check
 
@@ -44,6 +46,12 @@ Product logos for Pop CLI, Paseo and ink! are sourced from https://www.r0gue.io/
 ## Optional assets to supply
 
 - A new portrait, if you want to replace the existing avatar.
-- Real screenshots for Lona, Pop CLI, Paseo, ink!, and the identity wallet. Current product visuals use official logos and illustrative graphics.
+- Real screenshots for Lona, Pop CLI, Paseo, ink!, and the identity wallet. Current project visuals use official logos and verified facts; product screenshots are not simulated.
 
 Employment dates and the original CV have been supplied. A separate Paseo employment date is unnecessary because it is a project within R0GUE.
+
+## Design and motion review
+
+The landing page was redesigned using [Hallmark](https://github.com/Nutlope/hallmark), with a recorded before/after audit and independent hero and finish reviews. See [the review notes](docs/design-review.md) and [desktop](docs/screenshots/desktop.png) / [mobile](docs/screenshots/mobile.png) screenshots.
+
+Motion uses native CSS and a small IntersectionObserver fallback: staggered name entrance, scroll-linked project panels, and disclosure transitions. Reduced-motion preferences show the static end state; navigation and native accordions work without JavaScript. No animation framework is required.

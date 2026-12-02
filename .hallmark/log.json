@@ -1,0 +1,29 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "theme": "brand",
+  "shape": "personal work index",
+  "axes": "dark/geometric-sans/cool",
+  "hero": "custom name masthead",
+  "nav": "compact linked index",
+  "footer": "direct LinkedIn contact",
+  "imagery": "existing portrait and official project logos",
+  "photos": [],
+  "entry": "personal name",
+  "fingerprint": "name masthead / employer disclosures / evidence panel / project index / talk index / writing index / contact",
+  "sections": [
+   "hero",
+   "work",
+   "projects",
+   "talks",
+   "writing",
+   "contact"
+  ],
+  "signature": "Alex Bean at masthead scale, followed by verified product evidence",
+  "waived": [],
+  "prompt": "Use Hallmark to remove AI-slop from Alex Bean's personal landing page and add accessible scroll animation.",
+  "date": "2026-12-02"
+ }
+]
