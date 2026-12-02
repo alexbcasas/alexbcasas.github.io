@@ -20,7 +20,7 @@ The main purpose of this migration is to add a new dimension into the Weights (2
 > PoV stands for Proof of Validity and is the proof that a collator from a Parachain sends to the Relay Chain, for more info check this [blog post](https://medium.com/polkadot-network/the-path-of-a-parachain-block-47d05765d7a).
 > 
 
-Gavin define 2D Weigths it in the Sub0 conference as:
+Gavin define 2D Weights it in the Sub0 conference as:
 
 > Needed for automated functions to be executed on-parachain (e.g. migrations, XCM, scheduled stuff) safely.
 > 

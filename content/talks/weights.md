@@ -1,6 +1,6 @@
 ---
 title: "Weights Concepts | Polkadot Deep Dives"
-description: "Talk about the new concept Weigths V2"
+description: "Talk about the new concept Weights V2"
 date: 2023-04-16T12:56:25+05:30
 weight: 160
 type: "workshop"

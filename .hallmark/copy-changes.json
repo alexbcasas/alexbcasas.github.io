@@ -1,0 +1,177 @@
+[
+  [
+    "Crypto products. Built to matter.",
+    "Alex Bean.",
+    "19, 38i: generic slogan and italic accent"
+  ],
+  [
+    "A builder, through & through.",
+    "Work",
+    "54: figurative section title and redundant eyebrow"
+  ],
+  [
+    "Code with a purpose.",
+    "Products I’ve helped ship",
+    "19, 54: generic claim"
+  ],
+  [
+    "Beyond the keyboard.",
+    "Talks and workshops",
+    "54: say what the section contains"
+  ],
+  [
+    "A little further down the stack.",
+    "Writing about Polkadot",
+    "54: use the actual subject"
+  ],
+  [
+    "Good things start with a conversation.",
+    "Building a crypto product?",
+    "19, 38i: generic close and italic accent"
+  ],
+  [
+    "Senior software engineer & technical founder. 10+ years turning complex systems into products people use. Mostly Rust & TypeScript.",
+    "Senior software engineer and technical founder building crypto products. / 10+ years building software. Rust and TypeScript.",
+    "19, 58: separate role from verified experience and skills"
+  ],
+  [
+    "Trading tools. Real users.",
+    "25,000+ registered users.",
+    "19: replace a generic caption with the supplied Lona metric"
+  ],
+  [
+    "From the infrastructure to the interface.",
+    "Removed",
+    "19: remove an unspecific hero footnote"
+  ],
+  [
+    "Products, protocols, and the people building on top of them.",
+    "Trading products, developer tools and blockchain infrastructure.",
+    "19: use the actual work categories"
+  ],
+  [
+    "Useful tools. Shared infrastructure. Things that make it out into the world.",
+    "Removed",
+    "19, 69: the named products supply these facts"
+  ],
+  [
+    "Contributing to the foundations.",
+    "Upstream contributions",
+    "19: use the actual contribution category"
+  ],
+  [
+    "Based in Barcelona. Building everywhere.",
+    "Based in Barcelona.",
+    "19: remove the generic closing phrase"
+  ],
+  [
+    "Built with care. Shared on GitHub.",
+    "Source on GitHub.",
+    "19: a concrete link label"
+  ],
+  [
+    "Tech lead for the trading product used by 25,000+ registered users. From strategy creation to backtesting and validation.",
+    "Creating, backtesting and validating trading strategies. Leading engineering at Mindsight Ventures.",
+    "58, 69: tighten the homepage summary; work disclosures and project content retain the full facts"
+  ],
+  [
+    "All-in-one CLI for Polkadot development. Build, test, and deploy parachains and smart contracts from a single tool. Core maintainer and main contributor.",
+    "Build, test and deploy Polkadot chains and smart contracts.",
+    "58, 69: tighten the homepage summary; work disclosures and project content retain the full facts"
+  ],
+  [
+    "Co-lead maintainer of the community testnet where teams test chains and runtime upgrades before production.",
+    "Polkadot’s community testnet for chains, infrastructure and runtime upgrades.",
+    "58, 69: tighten the homepage summary; work disclosures and project content retain the full facts"
+  ],
+  [
+    "Contributed to Polkadot’s Rust smart contract framework, including developer tooling, onboarding resources and ecosystem support.",
+    "Developer tooling, onboarding resources and ecosystem support for Rust smart contracts.",
+    "58, 69: tighten the homepage summary; work disclosures and project content retain the full facts"
+  ],
+  [
+    "Built a mobile SSI wallet for Android and iOS, bringing DIDs and Verifiable Credentials into a usable product.",
+    "An SSI wallet for Android and iOS, built around decentralized identity.",
+    "58, 69: tighten the homepage summary; work disclosures and project content retain the full facts"
+  ],
+  [
+    "Article explaining the new concept of Weights v2.",
+    "Shown on the writing archive and article, omitted from the homepage index",
+    "58, 69: the homepage keeps the title, date and working article link"
+  ],
+  [
+    "A guide about how to add a custom RPC on your node.",
+    "Shown on the writing archive and article, omitted from the homepage index",
+    "58, 69: the homepage keeps the title, date and working article link"
+  ],
+  [
+    "A step by step how to do a state rollback in a Parachain.",
+    "Shown on the writing archive and article, omitted from the homepage index",
+    "58, 69: the homepage keeps the title, date and working article link"
+  ],
+  [
+    "The experience",
+    "Folded into the factual heading or role",
+    "54: redundant eyebrow removed"
+  ],
+  [
+    "Selected work",
+    "Folded into the factual heading or role",
+    "54: redundant eyebrow removed"
+  ],
+  [
+    "In the open",
+    "Folded into the factual heading or role",
+    "54: redundant eyebrow removed"
+  ],
+  [
+    "Sharing what I learn",
+    "Folded into the factual heading or role",
+    "54: redundant eyebrow removed"
+  ],
+  [
+    "Notes from the work",
+    "Folded into the factual heading or role",
+    "54: redundant eyebrow removed"
+  ],
+  [
+    "Make something that matters",
+    "Folded into the factual heading or role",
+    "54: redundant eyebrow removed"
+  ],
+  [
+    "Alex Bean / Engineer & Founder",
+    "Folded into the factual heading or role",
+    "54: redundant eyebrow removed"
+  ],
+  [
+    "Products I’ve helped ship",
+    "Removed",
+    "User requested removing the title; Lona remains as its own entry"
+  ],
+  [
+    "R0GUE projects",
+    "Open source projects",
+    "User-requested heading change"
+  ],
+  [
+    "Identity wallet",
+    "Removed from project showcase and generated project routes",
+    "User-requested removal; employment history remains factual"
+  ],
+  [
+    "Writing about Polkadot / Writing navigation",
+    "Removed from landing page and navigation",
+    "User-requested removal"
+  ],
+  [
+    "Building a crypto product? / Based in Barcelona.",
+    "Removed from the closing section",
+    "User requested a personal landing page without a consulting pitch"
+  ],
+  [
+    "Let’s talk",
+    "LinkedIn",
+    "Direct profile link in the header"
+  ]
+]

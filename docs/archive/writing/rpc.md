@@ -6,11 +6,10 @@ draft: false
 summary: "A guide about how to add a custom RPC on your node."
 #tags: ["dsa"]
 categories: ["polkadot", "substrate", "substrate-node-template"]
-aliases: [/dsa]
 ---
 
-Remote Procedure Calls, or RPCs, are a way for an external program—for example, a browser or front-end application—to communicate with a Substrate node. 
-Substrate comes with several default [RPCs](https://polkadot.js.org/docs/substrate/rpc/). 
+Remote Procedure Calls, or RPCs, are a way for an external program, for example a browser or front-end application, to communicate with a Substrate node.
+Substrate comes with several default [RPCs](https://polkadot.js.org/docs/substrate/rpc/).
 
 ### Learning Objectives
 By the end of this document, you should be able to:
@@ -31,19 +30,19 @@ cargo build --release
 ```
 
 ### Add custom RPC in our pallet
-Modify the pallet to add the custom RPC calls. The pallet template has a function `do_something` that store a value in the storage. 
+Modify the pallet to add the custom RPC calls. The pallet template has a function `do_something` that store a value in the storage.
 For this tutorial we are going to create an RPC call that reads that value in the storage.
 1.  Inside the pallet template folder create a new folder called rpc: `pallets/template/src/rpc`
 
 2. The RPC call interacts with the pallet-tempate runtime API to call the function that gets the value. For that we will create a pallet-template-runtime-api. Create a new folder inside the rpc folder: `pallets/template/src/rpc/runtime-api`
 
     *This folder can live anywhere you like, but because it defines an API that is closely related to a particular pallet, it makes sense to include the API definition in the pallet's directory.*
-    
+
 3. Create the `Cargo.toml` file for the runtime-api package. In `pallets/template/src/rpc/runtime-api/Cargo.toml`
 ```toml
 [package]
 name = "pallet-template-runtime-api"
-authors = ["Alex Bean <https://github.com/AlexD10S>"]
+authors = ["Alex Bean <https://github.com/alexbcasas>"]
 version = "1.0.0"
 edition = "2021"
 
@@ -85,14 +84,14 @@ sp_api::decl_runtime_apis! {
     And the [JSON-RPC library] for Rust (https://github.com/paritytech/jsonrpsee)
 
     `jsonrpsee = { version = "0.15.1", features = ["server", "macros"] }`
-    
+
     *Full file:*
 ```toml
 [package]
 name = "pallet-template-rpc"
 version = "1.0.0"
 edition = "2021"
-authors = ["Alex Bean <https://github.com/AlexD10S>"]
+authors = ["Alex Bean <https://github.com/alexbcasas>"]
 description = 'RPC methods for the template pallet'
 
 [package.metadata.docs.rs]
@@ -124,8 +123,8 @@ std = [
 ```
 6. Inside the rpc folder create a src folder with a lib.rs where we will define the Pallet Template RPC.
 
-    * 6.1.  First define the RPC interface. 
-Notice that the struct that implements the RPC needs a reference to the client. This is necessary so we can actually call into the runtime. 
+    * 6.1.  First define the RPC interface.
+Notice that the struct that implements the RPC needs a reference to the client. This is necessary so we can actually call into the runtime.
 And the struct is generic over the BlockHash type. This is because it will call a runtime API, and runtime APIs must always be called at a specific block.
 ```rs
 #[rpc(client, server)]
@@ -150,7 +149,7 @@ impl<C, Block> TemplatePallet<C, Block> {
 }
 ```
 
- * 6.2. Now the RPC's implementation. 
+ * 6.2. Now the RPC's implementation.
 The additional syntax here is related to calling the runtime at a specific block, as well as ensuring that the runtime we're calling actually has the correct runtime API available.
 
 ```rs
@@ -283,7 +282,7 @@ To add the node-specific RPC methods modify the files in the node to include our
 
 *  First adding the new pallet in the configuration file in the node/Config.toml:
  `pallet-template-rpc = { version = "1.0.0", path = "../pallets/template/rpc" }`
- 
+
  * Then adding the node-specific RPC methods. Modify the file node/rpc.rs and there include the pallet template  RPC code.
 ```rs
  /// Instantiate all full RPC extensions.
@@ -320,7 +319,7 @@ where
 }
 ```
 
-**Well done!**  👏  👏 
+**Well done!**  👏  👏
 
 ### Query the RPC calls
 Now let's see how to query this call.
@@ -334,12 +333,12 @@ cargo build --release
 To check the pallet RPC methods has been include open PokadotJS and go under the tab Development > RPC calls.
 In the dropdown "Call the selected endpoint", pick rpc and the function methods() and you will see all the RPC methods available, included the one that we have just included.
 
-![](https://i.imgur.com/zR9mVtj.png)
+![](/images/rpc/zR9mVtj.png)
 
 
-To test it, we are going to first store a value using the methods of the pallet. 
+To test it, we are going to first store a value using the methods of the pallet.
 Going under Development > Extrinsics, in the Dropdown pick the templateModule and the function doSomething(something) and fill the value something, like in the picture below.
-![](https://i.imgur.com/eOS2VW7.png)
+![](/images/rpc/eOS2VW7.png)
 
 We have stored a value there, and we can test our RPC method now to get that value.
 
@@ -347,7 +346,7 @@ Is possible to test the RPC request with Postman or CURL.
 
 * An example with Postman, a POST method to query the template_getValue method:
 
-![](https://i.imgur.com/vpqpVl1.png)
+![](/images/rpc/vpqpVl1.png)
 
 
 * And an example using CURL, in the command line:
@@ -357,7 +356,7 @@ Is possible to test the RPC request with Postman or CURL.
 Will return the same as Postman in the console:
 `{"jsonrpc":"2.0","result":100,"id":1}`
 
-A full example of the code of this tutorial can be found here: https://github.com/AlexD10S/susbtrate-node-template/tree/rpc-custom-methods
+A full example of the code of this tutorial can be found here: https://github.com/alexbcasas/susbtrate-node-template/tree/rpc-custom-methods
 
 
 Originally posted here: -

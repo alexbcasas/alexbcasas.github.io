@@ -1,0 +1,84 @@
+[
+  {
+    "company": "Lona",
+    "role": "Tech Lead",
+    "context": "Mindsight Ventures",
+    "start": "2026-08-01",
+    "current": true,
+    "logo": "lona.svg",
+    "mark": "L",
+    "url": "https://www.lona.agency/",
+    "description": "Leading engineering for a trading product. Building the product and systems that turn trading ideas into tested strategies.",
+    "tags": [
+      "Trading",
+      "Product engineering",
+      "Technical leadership"
+    ]
+  },
+  {
+    "company": "R0GUE",
+    "role": "Co-founder",
+    "context": "Web3 engineering studio",
+    "mark": "R0",
+    "logo": "r0gue.png",
+    "url": "https://r0gue.io",
+    "description": "Co-founded a Web3 engineering studio building blockchain infrastructure and developer tooling. Co-created Pop CLI, co-lead maintenance of Paseo, and contributed to ink!.",
+    "tags": [
+      "Rust",
+      "TypeScript",
+      "Developer tooling"
+    ],
+    "current": true,
+    "start": "2024-03-01",
+    "projects": [
+      "pop-cli",
+      "paseo",
+      "ink"
+    ]
+  },
+  {
+    "company": "Parity Technologies",
+    "role": "Polkadot Support Engineer",
+    "context": "Polkadot ecosystem",
+    "url": "https://www.parity.io/",
+    "description": "Supported teams building on Polkadot. Built tooling and proof of concepts, contributed technical documentation, ran workshops and mentored developers at hackathons.",
+    "tags": [
+      "Rust",
+      "TypeScript",
+      "Developer experience"
+    ],
+    "start": "2022-06-01",
+    "end": "2024-03-01",
+    "logo": "parity-mark.svg"
+  },
+  {
+    "company": "Validated ID",
+    "role": "Software Engineer",
+    "context": "Self-sovereign identity",
+    "mark": "V",
+    "logo": "validated-id.png",
+    "url": "https://www.validatedid.com/",
+    "description": "Built mobile identity applications with React Native and Node.js. Worked with DIDs and Verifiable Credentials, including EBSI and DIF standards.",
+    "tags": [
+      "React Native",
+      "Node.js",
+      "Decentralized identity"
+    ],
+    "start": "2019-10-01",
+    "end": "2022-06-01"
+  },
+  {
+    "company": "GIRT Mobile",
+    "role": "Software Engineer",
+    "context": "Galway, Ireland",
+    "description": "Built production mobile applications for credit unions and financial institutions in Ireland.",
+    "tags": [
+      "Mobile",
+      "Financial services"
+    ],
+    "start": "2017-02-01",
+    "end": "2019-06-01",
+    "logo": "girt.png",
+    "url": "https://www.girtmobile.com/"
+  }
+]

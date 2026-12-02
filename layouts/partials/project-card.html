@@ -1,0 +1,9 @@
+<a class="project-card project-{{ .Params.visual }}" href="{{ .Params.externalLink }}">
+  <div class="project-visual" aria-hidden="true">{{ with .Params.logo }}<img src="{{ printf "images/brands/%s" . | relURL }}" width="{{ if eq $.Params.visual "ink" }}306{{ else }}212{{ end }}" height="{{ if eq $.Params.visual "ink" }}152{{ else }}66{{ end }}" alt="" loading="lazy">{{ end }}</div>
+  <div class="project-copy">
+    <div class="project-title"><h3>{{ .Title }}</h3><span>{{ .Params.role }}</span></div>
+    {{ with .Params.impact }}<div class="project-impact"><strong>{{ . }}</strong>{{ with $.Params.impactNote }}<small>{{ . }}</small>{{ end }}</div>{{ end }}
+    <p class="project-summary">{{ .Description }}</p>
+    <div class="tags">{{ range .Params.tags }}<span>{{ . }}</span>{{ end }}</div>
+  </div>
+</a>

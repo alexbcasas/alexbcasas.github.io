@@ -1,0 +1,13 @@
+{{ $projects := (where .Site.RegularPages "Section" "projects").ByWeight }}
+<section id="projects" class="section open-source-section" aria-labelledby="projects-title">
+  <div class="section-heading"><h2 id="projects-title">Open source projects</h2><a class="text-link" href="https://www.r0gue.io/products">R0GUE products</a></div>
+  <div class="project-explorer" data-project-explorer>
+    <div class="project-tabs" data-project-tabs aria-label="Open source projects" hidden>
+      {{ range where $projects "Params.parent" "R0GUE" }}<button type="button" id="tab-{{ .Params.visual }}" aria-controls="panel-{{ .Params.visual }}"><span>{{ .Title }}</span>{{ with .Params.selectorNote }}<small>{{ . }}</small>{{ end }}</button>{{ end }}
+    </div>
+    <div class="project-grid rogue-project-grid">
+      {{ range where $projects "Params.parent" "R0GUE" }}<div class="project-panel" id="panel-{{ .Params.visual }}" data-project-panel>{{ partial "project-card.html" . }}</div>{{ end }}
+    </div>
+  </div>
+  <div class="contributions"><p>Upstream contributions</p><div class="contribution-links">{{ with .Site.GetPage "/projects/polkadot-sdk" }}<a href="{{ .Params.externalLink }}"><strong>{{ .Title }}</strong><span>Rust · Open source</span></a>{{ end }}</div></div>
+</section>
