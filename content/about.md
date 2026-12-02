@@ -1,16 +1,23 @@
 ---
-title: "About Me"
+title: "About"
 url: "/about/"
-layout: "About"
-description: "About"
+layout: "about"
+description: "About Alex Bean"
+
+stack:
+  - Rust (4+ years)
+  - TypeScript
+  - React
+  - React Native
+  - Node.js
+  - XCM
+  - Polkadot SDK
 ---
 
-I'm **Alex Bean**, a software engineer and co-founder building AI systems and developer infrastructure.
+I'm Alex Bean, a senior software engineer and technical founder with 10+ years of experience building products, infrastructure, and developer tools. Most of my work is in Rust and TypeScript.
 
-I co-founded [R0GUE](https://r0gue.io), an engineering company working at the intersection of AI, blockchain, and secure systems. My work spans AI agent systems, developer infrastructure, private AI platforms, and open-source tooling.
+I'm currently Tech Lead for Lona at Mindsight Ventures, building a trading product with 25,000+ registered users. I also co-founded [R0GUE](https://r0gue.io), a Web3 engineering studio behind Pop CLI and blockchain infrastructure, where I co-lead maintenance of [Paseo](https://www.paseo.site/), Polkadot's community testnet, and contribute to [ink!](https://use.ink/).
 
-I was at [Parity Technologies](https://www.parity.io/) for two years, supporting teams building on Polkadot and building tooling, proof-of-concepts, and technical content in Rust and TypeScript. That also included running workshops and mentoring at hackathons across Europe and Latin America. Before that, three years at [Validated ID](https://www.validatedid.com/) working on VIDchain, one of Europe's early SSI and Verifiable Credentials platforms, including a mobile wallet for Android and iOS. My career started at [GIRT Mobile](https://www.girtmobile.com) in Galway (Ireland), building production software for financial organizations.
+Previously, I worked at Parity Technologies from June 2022 to March 2024 supporting Polkadot developers, and at Validated ID from October 2019 to June 2022 building an SSI wallet using React Native and Node.js. Before that, I built mobile apps for financial institutions at GIRT Mobile in Galway, Ireland, from February 2017 to June 2019.
 
-I have a Master's in Blockchain Technologies from the [Polytechnic University of Catalonia (UPC)](https://www.upc.edu/en) and a Computer Science degree from the University of Zaragoza.
-
-Reach me on [LinkedIn](https://linkedin.com/in/alejandrobeancasas) or [GitHub](https://github.com/AlexD10S).
+Reach me on [LinkedIn](https://linkedin.com/in/alejandrobeancasas) or [GitHub](https://github.com/alexbcasas).

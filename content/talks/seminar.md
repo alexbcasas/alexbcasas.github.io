@@ -1,6 +1,6 @@
 ---
 title: "Build a Betting Pallet - Substrate Seminar"
-description: "Testing XCM"
+description: "Building a betting pallet with Substrate and FRAME"
 date: 2022-12-20T12:56:25+05:30
 weight: 160
 type: "workshop"

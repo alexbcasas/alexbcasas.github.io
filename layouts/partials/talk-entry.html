@@ -1,0 +1,1 @@
+<a class="entry" href="{{ .Params.externalLink | default .RelPermalink }}"><span class="entry-type">{{ if eq .Params.type "mentor" }}Mentoring{{ else if eq .Params.type "interview" }}Interview{{ else }}Workshop{{ end }}</span><span class="entry-title">{{ .Title }}</span><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2006" }}</time></a>

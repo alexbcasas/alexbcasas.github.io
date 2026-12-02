@@ -1,8 +1,2 @@
-{{ if .Title }}
-<figure>
-  <img src="{{ .Destination | safeURL }}" alt="{{ .Text }}" />
-  <figcaption>{{ .Title }}</figcaption>
-</figure>
-{{ else }}
-<img src="{{ .Destination | safeURL }}" alt="{{ .Text }}" />
-{{ end }}
+{{ $src := .Destination }}{{ if strings.HasPrefix $src "/" }}{{ $src = strings.TrimPrefix "/" $src | relURL }}{{ end }}
+{{ with .Title }}<figure>{{ end }}<img src="{{ $src | safeURL }}" alt="{{ .Text }}" loading="lazy" decoding="async">{{ with .Title }}<figcaption>{{ . }}</figcaption></figure>{{ end }}

@@ -1,7 +1,14 @@
 ---
 title: "ink!"
-description: "Contributor to ink!, a Rust-based eDSL for writing WebAssembly smart contracts. Worked on the language runtime, standard library, and developer-facing tooling."
-externalLink: "https://github.com/use-ink/ink/commits?author=AlexD10S"
+impact: "Rust smart contracts, from code to builders."
+description: "Contributed to Polkadot’s Rust smart contract framework, including developer tooling, onboarding resources and ecosystem support."
+externalLink: "https://github.com/use-ink/ink/commits?author=alexbcasas"
 github: "use-ink/ink"
+role: "Contributor"
+parent: "R0GUE"
+logo: "ink.png"
+tags: ["Rust", "Developer tooling"]
 weight: 4
+featured: true
+visual: "ink"
 ---

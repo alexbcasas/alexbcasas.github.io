@@ -6,7 +6,6 @@ draft: false
 summary: "A step by step how to do a state rollback in a Parachain."
 #tags: ["dsa"]
 categories: ["polkadot", "substrate", "parachains"]
-aliases: [/dsa]
 featuredImage: "/images/rollback/cover-image.png"
 images: ["/images/rollback/cover-image.png"]
 ---
@@ -70,10 +69,10 @@ For the demo now, we going to delete all the information left in the databases o
     ```
 2. Offboard the parachain
     Going under the Sudo sub-page, pick parasSudoWrapper > sudoScheduleParaCleanup and the id of our parachain in our case 2002 (By default following the tutorial should be 2000).
-    ![](https://i.imgur.com/piKAy8P.png)
+    ![](/images/rollback/piKAy8P.png)
 
     If you go under the Network > Parachains sub-page, you will see is offboarding the parachain.
-    ![](https://i.imgur.com/eT57XCW.png)
+    ![](/images/rollback/eT57XCW.png)
 
 ### Restart the parachain
 After that we want to restart our parachain in the same block 20 as we saved the state.
@@ -97,7 +96,7 @@ Now we run a node of our parachain again, setting the new chain state JSON file.
 
 And register the parachain again going under the Sudo sub-page, pick parasSudoWrapper > sudoScheduleParaInitialize, using the new genesisHead: `chain-exported-genesis-state-20` and validationCode: `chain-exported-genesis-wasm`
 
-![](https://i.imgur.com/h1XUBTl.png)
+![](/images/rollback/h1XUBTl.png)
 
 Originally posted here: -
 

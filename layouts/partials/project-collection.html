@@ -1,0 +1,6 @@
+{{ $projects := (where .Site.RegularPages "Section" "projects").ByWeight }}
+<div class="project-grid">{{ range where (where $projects "Params.featured" true) "Params.parent" "ne" "R0GUE" }}{{ partial "project-card.html" . }}{{ end }}</div>
+<div class="project-family">
+  <div class="project-family-heading"><div><p class="eyebrow">Built at R0GUE</p><h3>Tools for the people building on Polkadot.</h3></div><a class="text-link" href="https://www.r0gue.io/products">R0GUE products</a></div>
+  <div class="project-grid rogue-project-grid">{{ range where $projects "Params.parent" "R0GUE" }}{{ partial "project-card.html" . }}{{ end }}</div>
+</div>
