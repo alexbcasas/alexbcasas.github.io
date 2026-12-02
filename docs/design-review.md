@@ -80,3 +80,7 @@ Generated-file browser checks pass for the revised copy, removed claims, project
 ## Simplified company history
 
 Removed the separate “Co-created Pop CLI. Co-lead maintainer of Paseo.” hero line. Work is now a semantic static list with five roles, logos, companies, dates and durations. Removed the plus icons, disclosure behavior, descriptions and nested product links. The original source data is retained for a future revision. Mobile/desktop rendering and generated links pass; no server was started.
+
+## Travel subtitle and Marrakech
+
+Added “I like to travel, run and do HYROX.” below Outside the keyboard. Added the verified Marrakech Half Marathon 2025 net result (1:48:27) with its official result link. The map now extends south into Morocco and keeps all five city markers on the initial view. A small local generator retains reproducibility of the geographic projection. Native zoom, map selection and the six-event no-JavaScript fallback remain available; no server or publication is required.

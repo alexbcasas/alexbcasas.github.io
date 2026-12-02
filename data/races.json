@@ -38,6 +38,17 @@
     "location": "seville"
   },
   {
+    "name": "Marrakech Half Marathon",
+    "type": "Half marathon",
+    "year": 2025,
+    "date": "2025-01-26",
+    "time": "1:48:27",
+    "duration": "PT1H48M27S",
+    "timeLabel": "Net time",
+    "url": "https://results.racetimermorocco.com/event/1024/participants/157937",
+    "location": "marrakech"
+  },
+  {
     "name": "Behobia-San Sebastián",
     "type": "Road race",
     "year": 2021,

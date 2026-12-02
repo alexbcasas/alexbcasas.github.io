@@ -61,6 +61,8 @@ The current landing page is a personal profile: Work, Open source projects, Talk
 
 Project selection supports touch, click and Left/Right/Home/End keys. With JavaScript disabled, all projects remain visible. Sticky navigation tracks the current section and page progress. Reduced motion keeps the same content and controls without transitions. See `docs/interaction-direction.md` for the requested landing-page-design skill application.
 
-The Outside section now has an interactive city map. `data/races.json` assigns each event to a location in `data/race_locations.json`; `static/images/race-map-iberia.svg` is the local basemap. Details and geographic data sources are in `docs/race-sources.md`. Markers show cities rather than race courses. All results remain visible without JavaScript.
+The Outside section now has an interactive city map. `data/races.json` assigns each event to a location in `data/race_locations.json`; `static/images/race-map-spain-morocco.svg` is the local basemap. Details and geographic data sources are in `docs/race-sources.md`. Markers show cities rather than race courses. All results remain visible without JavaScript.
 
 Project metrics are dated, manually verified snapshots rather than live counters. Current sources and pending content updates (including Valencia's post-race result) are documented in `docs/content-evidence.md`.
+
+To regenerate the Spain–Morocco basemap after changing city coordinates, use `python3 scripts/build-race-map.py /path/to/ne_50m_admin_0_countries.geojson`. The geographic source is public-domain Natural Earth; the command runs offline.

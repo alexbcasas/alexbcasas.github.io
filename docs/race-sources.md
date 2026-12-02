@@ -31,3 +31,11 @@ Geography: [Natural Earth 1:50m country outlines](https://github.com/nvkelso/nat
 | San Sebastián | -1.979993 | 43.320391 |
 
 Markers show approximate city locations, not start lines, HYROX venues or race routes. Behobia's finish city is San Sebastián. There are no invented courses or GPX tracks. Barcelona groups the two supplied events; Valencia still has no finish time. Original result links and the distinctions between chip, overall and published finish time are retained.
+
+## Marrakech addition
+
+Added the **Marrakech Half Marathon 2025** from the [supplied official Racetimer Morocco result](https://results.racetimermorocco.com/event/1024/participants/157937). Matched Alejandro Bean Casas, bib 7162, men's 21km. The official participant API reports `net_time: 1:48:27` and `gun_time: 1:54:40`; the website uses the **net time 1:48:27**, explicitly labelled Net time. The event API gives 26 January 2025. No ranking or pace was needed for the landing page.
+
+The local map now includes Spain and Morocco. Marrakech's approximate city coordinates (longitude -8.001933, latitude 31.631939) come from the same Natural Earth populated-places dataset, where the city is named Marrakesh. The displayed city is Marrakech, matching the event. The marker is not a course or start line.
+
+The expanded Mercator basemap is reproducible with `python3 scripts/build-race-map.py /path/to/ne_50m_admin_0_countries.geojson`. It uses a 1000×1000 viewBox, western longitude -13°, eastern longitude 6° and northern latitude 45°. This command makes no network requests and recalculates marker percentages from the saved coordinates. Its output is `static/images/race-map-spain-morocco.svg`.

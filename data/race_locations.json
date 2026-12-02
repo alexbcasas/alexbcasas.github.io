@@ -4,31 +4,39 @@
     "name": "Barcelona",
     "longitude": 2.181424,
     "latitude": 41.385245,
-    "x": 84.01,
-    "y": 42.762
+    "x": 79.902,
+    "y": 26.107
   },
   {
     "id": "valencia",
     "name": "Valencia",
     "longitude": -0.401958,
     "latitude": 39.486963,
-    "x": 66.193,
-    "y": 64.265
+    "x": 66.305,
+    "y": 39.235
   },
   {
     "id": "seville",
     "name": "Seville",
     "longitude": -5.980007,
     "latitude": 37.405015,
-    "x": 27.724,
-    "y": 87.184
+    "x": 36.947,
+    "y": 53.228
   },
   {
     "id": "san-sebastian",
     "name": "San Sebastián",
     "longitude": -1.979993,
     "latitude": 43.320391,
-    "x": 55.31,
-    "y": 20.185
+    "x": 58.0,
+    "y": 12.324
+  },
+  {
+    "id": "marrakech",
+    "name": "Marrakech",
+    "longitude": -8.001933,
+    "latitude": 31.631939,
+    "x": 26.306,
+    "y": 90.135
   }
 ]

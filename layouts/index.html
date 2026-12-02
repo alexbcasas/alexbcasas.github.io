@@ -28,7 +28,7 @@
     <div class="entry-list">{{ range first 5 (where .Site.RegularPages "Section" "talks").ByDate.Reverse }}{{ partial "talk-entry.html" (dict "page" . "showDate" false) }}{{ end }}{{ with .Site.GetPage "/talks/weights" }}{{ partial "talk-entry.html" (dict "page" . "showDate" false) }}{{ end }}</div>
   </section>
   <section id="outside" class="section outside-section" aria-labelledby="outside-title">
-    <div class="section-heading"><h2 id="outside-title">Outside the keyboard</h2></div>
+    <div class="section-heading"><h2 id="outside-title">Outside the keyboard</h2><p>I like to travel, run and do HYROX.</p></div>
     {{ partial "race-map.html" . }}
   </section>
 </div>

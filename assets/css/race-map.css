@@ -2,7 +2,7 @@
 .race-atlas { display: grid; grid-template-columns: minmax(0,3fr) minmax(0,2fr); gap: var(--space-lg); }
 .race-map-area { min-width: 0; }
 .race-map-intro { font-size: var(--text-md); margin-bottom: var(--space-md); color: var(--color-muted); }
-.race-map-viewport { position: relative; overflow: hidden; aspect-ratio: 1000 / 800; border: 1px solid var(--color-rule); background: #dbe6e5; isolation: isolate; }
+.race-map-viewport { position: relative; overflow: hidden; aspect-ratio: 1; border: 1px solid var(--color-rule); background: #dbe6e5; isolation: isolate; }
 .race-atlas.is-interactive .race-map-viewport { cursor: grab; }
 .race-atlas.is-interactive .race-map-viewport.is-dragging { cursor: grabbing; }
 .race-map-world { position: absolute; inset: 0; transform-origin: 0 0; }
@@ -61,8 +61,13 @@
   .race-city-results > h3 { font-size: var(--text-2xl); }
 }
 /* Keep the southern marker above the coast and controls away from the city pins. */
-.pin-seville { flex-direction: column-reverse; transform: translate(-50%,-52px); }
-.pin-seville .map-pin-label { margin-top: 0; margin-bottom: 5px; }
+.pin-seville, .pin-marrakech { flex-direction: column-reverse; transform: translate(-50%,-52px); }
+.pin-seville .map-pin-label, .pin-marrakech .map-pin-label { margin-top: 0; margin-bottom: 5px; }
 .race-map-controls { left: var(--space-sm); right: auto; display: grid; grid-template-columns: 44px 44px; }
 .race-map-controls [data-map-reset] { grid-column: 1 / -1; }
 @media (max-width: 40rem) { .race-map-controls { left: 4px; right: auto; } }
+@media (max-width: 40rem) {
+  .pin-barcelona { flex-direction: column-reverse; transform: translate(-50%,-72px); }
+  .pin-barcelona .map-pin-label { position: relative; margin-top: 0; margin-bottom: 25px; transform: none; }
+  .pin-barcelona .map-pin-label::after { content: ''; position: absolute; top: 100%; left: 50%; width: 1px; height: 25px; background: #7d7a69; }
+}

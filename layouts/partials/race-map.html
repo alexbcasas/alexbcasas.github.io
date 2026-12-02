@@ -1,9 +1,9 @@
 <div class="race-atlas" data-race-atlas>
   <div class="race-map-area">
-    <p class="race-map-intro" id="race-map-help">Pick a city. See the finish.</p>
-    <div class="race-map-viewport" data-map-viewport tabindex="0" role="region" aria-label="Race locations in Spain" aria-describedby="race-map-help">
+    <p class="race-map-intro" id="race-map-help">Choose a city to see my races.</p>
+    <div class="race-map-viewport" data-map-viewport tabindex="0" role="region" aria-label="Race locations in Spain and Morocco" aria-describedby="race-map-help">
       <div class="race-map-world" data-map-world>
-        <img class="race-map-geography" src="{{ "images/race-map-iberia.svg" | relURL }}" width="1000" height="800" alt="" draggable="false">
+        <img class="race-map-geography" src="{{ "images/race-map-spain-morocco.svg" | relURL }}" width="1000" height="1000" alt="" draggable="false">
         {{ range .Site.Data.race_locations }}
         <a class="race-map-pin pin-{{ .id }}" href="#races-{{ .id }}" data-map-city="{{ .id }}" aria-controls="races-{{ .id }}" style="left:{{ .x }}%;top:{{ .y }}%"><span class="map-pin-dot" aria-hidden="true"></span><span class="map-pin-label">{{ .name }}{{ $count := len (where $.Site.Data.races "location" .id) }}{{ if gt $count 1 }} <span class="map-pin-count">{{ $count }}</span>{{ end }}</span></a>
         {{ end }}
