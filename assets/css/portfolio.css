@@ -34,8 +34,8 @@ nav a.active { color: var(--color-accent); }
 .button:hover { color: var(--color-ink); border-color: var(--color-ink); transform: translateY(-3px); }
 .button.primary:hover { color: var(--color-accent-ink); background: var(--color-ink); }
 .hero-portrait { margin: 0; padding-top: var(--space-lg); }
-.portrait-field { position: relative; background: var(--color-accent); padding: var(--space-xl) var(--space-lg); }
-.portrait-print { position: relative; transform: rotate(-5deg); border: 8px solid var(--color-ink); box-shadow: 12px 12px 0 var(--color-paper); }
+.portrait-field { position: relative; background: var(--color-accent); padding: var(--space-xl) var(--space-lg); perspective: 900px; }
+.portrait-print { position: relative; transform: rotate(-5deg) rotateX(var(--portrait-rx,0deg)) rotateY(var(--portrait-ry,0deg)) translate3d(var(--portrait-tx,0px),var(--portrait-ty,0px),0); border: 8px solid var(--color-ink); box-shadow: 12px 12px 0 var(--color-paper); }
 .portrait-print img { width: 100%; aspect-ratio: 1; object-fit: cover; filter: grayscale(1); }
 .portrait-spark { position: absolute; right: -12px; top: -54px; z-index: var(--z-raised); color: var(--color-ink); font-size: 7rem; line-height: 1; pointer-events: none; }
 .hero-portrait figcaption { display: grid; gap: var(--space-2xs); margin-top: var(--space-lg); font-size: var(--text-sm); }
@@ -126,11 +126,12 @@ nav a.active { color: var(--color-accent); }
   .motion-ready .hero-portrait { animation: print-arrive 900ms var(--ease-out) both; }
   .button, .expand-icon::after, .portrait-print, .portrait-print img, .portrait-spark, .entry-title { transition: transform var(--dur-long) var(--ease-out), filter var(--dur-long) var(--ease-out); }
   .project-tab-indicator { transition: transform var(--dur-long) var(--ease-out), width var(--dur-long) var(--ease-out); }
-  .hero-portrait:is(:hover,:focus-within) .portrait-print { transform: rotate(0); }
-  .hero-portrait:hover .portrait-print img { filter: grayscale(0); }
-  .hero-portrait:hover .portrait-spark { transform: rotate(90deg); }
   @keyframes name-arrive { from { opacity: .1; transform: translateX(-36px); } to { opacity: 1; transform: none; } }
   @keyframes print-arrive { from { opacity: .1; transform: translateY(36px) rotate(4deg); } to { opacity: 1; transform: none; } }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .hero-portrait:hover .portrait-print img { filter: grayscale(0); }
+  .hero-portrait:hover .portrait-spark { transform: rotate(90deg); }
 }
 @media (max-width: 60rem) {
   :root { --gutter: 28px; --section-gap: 96px; }

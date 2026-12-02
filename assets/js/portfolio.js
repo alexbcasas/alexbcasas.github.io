@@ -17,6 +17,39 @@
     el.textContent = [years ? `${years} ${years === 1 ? 'year' : 'years'}` : '', rest ? `${rest} ${rest === 1 ? 'month' : 'months'}` : ''].filter(Boolean).join(' ') || 'Less than a month';
   });
   const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
+  const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
+  const portraitField = document.querySelector('[data-portrait] .portrait-field');
+  if (portraitField) {
+    let pointerFrame = 0;
+    let pointerPosition = null;
+    const resetPortrait = () => {
+      cancelAnimationFrame(pointerFrame);
+      pointerFrame = 0;
+      pointerPosition = null;
+      ['--portrait-rx', '--portrait-ry', '--portrait-tx', '--portrait-ty'].forEach(property => portraitField.style.removeProperty(property));
+    };
+    portraitField.addEventListener('pointermove', event => {
+      if (event.pointerType !== 'mouse' || !finePointer.matches || motionPreference.matches) return;
+      pointerPosition = { x: event.clientX, y: event.clientY };
+      if (pointerFrame) return;
+      pointerFrame = requestAnimationFrame(() => {
+        pointerFrame = 0;
+        if (!pointerPosition) return;
+        const bounds = portraitField.getBoundingClientRect();
+        const mx = Math.max(-1, Math.min(1, (pointerPosition.x - bounds.left) / bounds.width * 2 - 1));
+        const my = Math.max(-1, Math.min(1, (pointerPosition.y - bounds.top) / bounds.height * 2 - 1));
+        portraitField.style.setProperty('--portrait-rx', `${-my * 4}deg`);
+        portraitField.style.setProperty('--portrait-ry', `${mx * 5}deg`);
+        portraitField.style.setProperty('--portrait-tx', `${mx * 4}px`);
+        portraitField.style.setProperty('--portrait-ty', `${my * 4}px`);
+      });
+    }, { passive: true });
+    portraitField.addEventListener('pointerleave', resetPortrait);
+    portraitField.addEventListener('pointercancel', resetPortrait);
+    finePointer.addEventListener('change', resetPortrait);
+    motionPreference.addEventListener('change', resetPortrait);
+    document.addEventListener('visibilitychange', () => { if (document.hidden) resetPortrait(); });
+  }
   const nav = [...document.querySelectorAll('nav a')];
   const sections = [...document.querySelectorAll('.hero, section[id]')];
   const progress = document.querySelector('.page-progress');
@@ -64,17 +97,23 @@
       const direction = index > selectedIndex ? 1 : -1;
       selectedIndex = index;
       tabs.forEach((tab, i) => {
+        panels[i].getAnimations({ subtree: true }).forEach(animation => animation.cancel());
         tab.setAttribute('aria-selected', String(i === index));
         tab.tabIndex = i === index ? 0 : -1;
         panels[i].hidden = i !== index;
       });
       if (focus) tabs[index].focus();
       if (animate && !motionPreference.matches) {
-        panels[index].getAnimations().forEach(animation => animation.cancel());
-        panels[index].animate([
-          { opacity: .3, transform: `translateX(${direction * 24}px)` },
+        panels[index].querySelector('.project-visual').animate([
+          { opacity: .35, transform: `translateX(${direction * 20}px)` },
           { opacity: 1, transform: 'none' }
-        ], { duration: 300, easing: 'cubic-bezier(.16, 1, .3, 1)' });
+        ], { duration: 420, easing: 'cubic-bezier(.16, 1, .3, 1)' });
+        panels[index].querySelectorAll('.project-title, .project-summary, .tags').forEach((part, i) => {
+          part.animate([
+            { opacity: .2, transform: 'translateY(10px)' },
+            { opacity: 1, transform: 'none' }
+          ], { duration: 360, delay: 50 + i * 45, easing: 'cubic-bezier(.16, 1, .3, 1)', fill: 'backwards' });
+        });
       }
       alignIndicator();
       queuePosition();
@@ -127,29 +166,20 @@
     const reveal = new IntersectionObserver(entries => {
       const entering = entries.filter(entry => entry.isIntersecting);
       entering.forEach((entry, index) => {
-        if (!motionPreference.matches) entry.target.animate([
-          { opacity: .25, transform: 'translateY(24px)' },
-          { opacity: 1, transform: 'none' }
-        ], { duration: 550, delay: Math.min(index, 3) * 65, easing: 'cubic-bezier(.16, 1, .3, 1)', fill: 'backwards' });
+        if (!motionPreference.matches) {
+          const heading = entry.target.matches('.section-heading');
+          entry.target.animate(heading ? [
+            { opacity: .35, filter: 'blur(6px)', transform: 'translateY(10px)' },
+            { opacity: 1, filter: 'blur(0px)', transform: 'none' }
+          ] : [
+            { opacity: .25, transform: 'translateY(20px)' },
+            { opacity: 1, transform: 'none' }
+          ], { duration: heading ? 700 : 450, delay: Math.min(index, 3) * 45, easing: 'cubic-bezier(.16, 1, .3, 1)', fill: 'backwards' });
+        }
         reveal.unobserve(entry.target);
       });
     }, { threshold: .12 });
     document.querySelectorAll('.section-heading, .work-item, .entry, .race-list > li').forEach(item => reveal.observe(item));
-  }
-  if ('IntersectionObserver' in window && !CSS.supports('animation-timeline: view()')) {
-    const panels = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        if (!motionPreference.matches && innerWidth >= 960) {
-          entry.target.animate([
-            { opacity: .25, transform: 'translateY(40px) scale(.98)' },
-            { opacity: 1, transform: 'none' }
-          ], { duration: 600, easing: 'cubic-bezier(.16, 1, .3, 1)' });
-        }
-        panels.unobserve(entry.target);
-      });
-    }, { threshold: .15 });
-    document.querySelectorAll('.project-visual').forEach(panel => panels.observe(panel));
   }
   motionPreference.addEventListener('change', event => {
     if (event.matches) document.getAnimations().forEach(animation => animation.cancel());

@@ -66,3 +66,7 @@ Validated generated HTML without launching a server: 43 HTML pages, 662 local re
 Replaced the full race-results board with a self-contained geographic map and one selected city panel. Barcelona groups both races; Valencia, Seville and San Sebastián each select their own result. The local Natural Earth outline is public domain. No PamPam account, subscription, tile service or framework dependency was added. Markers explicitly represent city locations rather than race courses.
 
 Selection supports touch, click, Tab/Enter/Space and live result announcements. Zoom is bounded and offers a reset; mouse dragging and arrow keys pan while zoomed. Native page scrolling stays available. Reduced motion removes map/result animations. Without JavaScript, city links jump to all four visible groups and all five events remain readable. Checks use generated files with browser interception, without starting a project server.
+
+## Motion study from juanmi.dev
+
+Observed the live reference in a browser, including its cursor-responsive portrait and blur-to-focus headings. Adapted those behaviors to the existing orange poster layout using bounded CSS perspective, event-driven pointer updates and finite heading/project animations. No reference assets or code were copied. The map stays intact. See [motion study and validation](motion-reference.md) and the [12-second browser recording](screenshots/motion-preview.webm).
