@@ -48,3 +48,9 @@ At Alex’s request, the Products heading, identity-wallet project, homepage wri
 Applied the user-requested landing-page-design skill to the existing personal-site brief; see [interaction direction](interaction-direction.md). The open source section now has an accessible project selector with keyboard navigation and a static no-JavaScript fallback. The header stays visible and shows scroll progress and the current section. Native work disclosures animate height where supported. Race links explicitly say View result.
 
 Writing's three articles now live outside Hugo under `docs/archive/writing/`; their old routes and the Writing index no longer exist. The remaining wallet wording was removed from employer descriptions without deleting the employer history. Browser checks cover all removed routes, seven widths (320–1920px), pointer and keyboard selection, native disclosures, sticky navigation, progress, reduced motion and disabled JavaScript. All pass. The current build checks 43 HTML pages and 661 local references.
+
+## Lona showcase removal and motion refinement
+
+Removed the standalone Lona showcase from the shared collection, including its 25,000-user panel and product copy. The current role remains in Work and the hero. Added a sliding active-project rail, directional project transitions, horizontal touch selection, staggered scroll entrances and hover/focus feedback for work, talks and race rows. Motion stays optional; no hover-only content or auto-playing project carousel.
+
+The verification harness serves generated files through browser request interception, with no project server. It checks the removed showcase, the active rail position, a horizontal touch gesture, keyboard selection, seven widths, reduced motion and disabled JavaScript, in addition to the prior route and navigation checks.

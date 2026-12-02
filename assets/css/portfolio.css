@@ -346,3 +346,23 @@ a.race-entry:hover h3 { text-decoration: underline; text-underline-offset: .3em;
 }
 
 .is-interactive .project-visual { animation: none; }
+
+/* A moving rail connects selection to the project panel; content stays visible without motion. */
+.project-tabs { position: relative; }
+.project-tabs button::after { display: none; }
+.project-tab-indicator { position: absolute; bottom: -1px; left: 0; height: 2px; background: var(--color-accent); pointer-events: none; }
+.is-interactive .rogue-project-grid { touch-action: pan-y pinch-zoom; overflow: clip; }
+.hero h1 { overflow: clip; }
+.hero-name-piece:last-child:hover { color: var(--color-accent); }
+.work-item summary, .entry, a.race-entry { position: relative; }
+.work-item summary::before, .entry::before, a.race-entry::before { content: ''; position: absolute; inset: 0; background: var(--color-paper-2); z-index: -1; opacity: 0; transform: scaleX(.97); transform-origin: left; pointer-events: none; }
+.work-item summary, .entry, a.race-entry { isolation: isolate; }
+.work-item summary:is(:hover, :focus-visible)::before, .entry:is(:hover, :focus-visible)::before, a.race-entry:is(:hover, :focus-visible)::before { opacity: 1; transform: scaleX(1); }
+.entry:is(:hover, :focus-visible) .entry-title { color: var(--color-accent); }
+@media (prefers-reduced-motion: no-preference) {
+  .project-tab-indicator { transition: transform var(--dur-long) var(--ease-out), width var(--dur-long) var(--ease-out); }
+  .hero-name-piece:last-child { transition: color var(--dur-short) var(--ease-out); }
+  .work-item summary::before, .entry::before, a.race-entry::before { transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-long) var(--ease-out); }
+  .motion-ready .hero-name-piece { animation-name: masthead-arrive; }
+  @keyframes masthead-arrive { from { opacity: .1; transform: translateY(100%); } to { opacity: 1; transform: none; } }
+}

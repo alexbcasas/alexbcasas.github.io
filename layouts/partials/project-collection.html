@@ -1,7 +1,4 @@
 {{ $projects := (where .Site.RegularPages "Section" "projects").ByWeight }}
-<section class="section lona-section" aria-labelledby="lona-title">
-  <div class="project-grid project-feature-grid">{{ with .Site.GetPage "/projects/lona" }}{{ partial "project-card.html" . }}{{ end }}</div>
-</section>
 <section id="projects" class="section open-source-section" aria-labelledby="projects-title">
   <div class="section-heading"><h2 id="projects-title">Open source projects</h2><a class="text-link" href="https://www.r0gue.io/products">R0GUE products</a></div>
   <div class="project-explorer" data-project-explorer>

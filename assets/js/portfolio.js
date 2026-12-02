@@ -49,7 +49,20 @@
     const tabs = [...list.querySelectorAll('button')];
     const panels = [...explorer.querySelectorAll('[data-project-panel]')];
     if (!tabs.length || tabs.length !== panels.length) return;
+    let selectedIndex = 0;
+    const indicator = document.createElement('span');
+    indicator.className = 'project-tab-indicator';
+    indicator.setAttribute('aria-hidden', 'true');
+    list.append(indicator);
+    const alignIndicator = () => {
+      const tab = tabs[selectedIndex];
+      indicator.style.width = `${tab.offsetWidth}px`;
+      indicator.style.transform = `translateX(${tab.offsetLeft}px)`;
+    };
     const select = (index, focus = false, animate = true) => {
+      if (animate && index === selectedIndex) return;
+      const direction = index > selectedIndex ? 1 : -1;
+      selectedIndex = index;
       tabs.forEach((tab, i) => {
         tab.setAttribute('aria-selected', String(i === index));
         tab.tabIndex = i === index ? 0 : -1;
@@ -59,10 +72,11 @@
       if (animate && !motionPreference.matches) {
         panels[index].getAnimations().forEach(animation => animation.cancel());
         panels[index].animate([
-          { opacity: .3, transform: 'translateY(12px)' },
+          { opacity: .3, transform: `translateX(${direction * 24}px)` },
           { opacity: 1, transform: 'none' }
         ], { duration: 300, easing: 'cubic-bezier(.16, 1, .3, 1)' });
       }
+      alignIndicator();
       queuePosition();
     };
     list.setAttribute('role', 'tablist');
@@ -82,7 +96,46 @@
     explorer.classList.add('is-interactive');
     list.hidden = false;
     select(0, false, false);
+    addEventListener('resize', alignIndicator);
+    document.fonts?.ready.then(alignIndicator);
+
+    // Let vertical scrolling and pinch zoom remain native. Only a clear horizontal
+    // touch gesture changes the selected project, without opening its link.
+    const surface = explorer.querySelector('.rogue-project-grid');
+    let gesture = null;
+    let suppressClickUntil = 0;
+    surface.addEventListener('pointerdown', event => {
+      if (event.isPrimary && event.pointerType === 'touch') gesture = { x: event.clientX, y: event.clientY };
+    });
+    surface.addEventListener('pointercancel', () => { gesture = null; });
+    surface.addEventListener('pointerup', event => {
+      if (!gesture || event.pointerType !== 'touch') return;
+      const dx = event.clientX - gesture.x, dy = event.clientY - gesture.y;
+      gesture = null;
+      if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+      suppressClickUntil = performance.now() + 400;
+      select((selectedIndex + (dx < 0 ? 1 : tabs.length - 1)) % tabs.length);
+    });
+    surface.addEventListener('click', event => {
+      if (event.detail && performance.now() < suppressClickUntil) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+    }, true);
   });
+  if ('IntersectionObserver' in window) {
+    const reveal = new IntersectionObserver(entries => {
+      const entering = entries.filter(entry => entry.isIntersecting);
+      entering.forEach((entry, index) => {
+        if (!motionPreference.matches) entry.target.animate([
+          { opacity: .25, transform: 'translateY(24px)' },
+          { opacity: 1, transform: 'none' }
+        ], { duration: 550, delay: Math.min(index, 3) * 65, easing: 'cubic-bezier(.16, 1, .3, 1)', fill: 'backwards' });
+        reveal.unobserve(entry.target);
+      });
+    }, { threshold: .12 });
+    document.querySelectorAll('.section-heading, .work-item, .entry, .race-list > li').forEach(item => reveal.observe(item));
+  }
   if ('IntersectionObserver' in window && !CSS.supports('animation-timeline: view()')) {
     const panels = new IntersectionObserver(entries => {
       entries.forEach(entry => {
