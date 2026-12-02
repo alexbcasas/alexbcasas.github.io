@@ -143,5 +143,35 @@
     "Alex Bean / Engineer & Founder",
     "Folded into the factual heading or role",
     "54: redundant eyebrow removed"
+  ],
+  [
+    "Products I’ve helped ship",
+    "Removed",
+    "User requested removing the title; Lona remains as its own entry"
+  ],
+  [
+    "R0GUE projects",
+    "Open source projects",
+    "User-requested heading change"
+  ],
+  [
+    "Identity wallet",
+    "Removed from project showcase and generated project routes",
+    "User-requested removal; employment history remains factual"
+  ],
+  [
+    "Writing about Polkadot / Writing navigation",
+    "Removed from landing page and navigation",
+    "User-requested removal"
+  ],
+  [
+    "Building a crypto product? / Based in Barcelona.",
+    "Removed from the closing section",
+    "User requested a personal landing page without a consulting pitch"
+  ],
+  [
+    "Let’s talk",
+    "LinkedIn",
+    "Direct profile link in the header"
   ]
 ]

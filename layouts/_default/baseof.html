@@ -26,9 +26,9 @@
   <header class="site-header shell">
     <a class="wordmark" href="{{ .Site.Home.RelPermalink }}" aria-label="Alex Bean, home">ab<span>.</span></a>
     <nav aria-label="Main navigation">
-      {{ range slice "Work" "Projects" "Talks" "Writing" }}<a href="{{ $.Site.Home.RelPermalink }}#{{ lower . }}">{{ . }}</a>{{ end }}
+      {{ range slice "Work" "Projects" "Talks" "Outside" }}<a href="{{ $.Site.Home.RelPermalink }}#{{ lower . }}">{{ . }}</a>{{ end }}
     </nav>
-    <a class="header-contact" href="{{ .Site.Data.profile.linkedin }}">Let’s talk<span aria-hidden="true"> +</span></a>
+    <a class="header-contact" href="{{ .Site.Data.profile.linkedin }}">LinkedIn</a>
   </header>
   <main id="main">{{ block "content" . }}{{ end }}</main>
   <footer class="site-footer shell"><a href="{{ .Site.Home.RelPermalink }}">Alex Bean<span class="accent">.</span></a><span>Source on <a href="{{ .Site.Data.profile.github }}">GitHub</a>.</span><a href="#main">Back to top</a></footer>

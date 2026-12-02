@@ -27,3 +27,7 @@ defaultContentLanguage = "en"
 [[module.mounts]]
   source = "static/images/avatar.png"
   target = "assets/images/avatar.png"
+
+[[module.mounts]]
+  source = "static/images/brands/girt.png"
+  target = "assets/images/brands/girt.png"

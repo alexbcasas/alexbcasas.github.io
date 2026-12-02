@@ -38,3 +38,7 @@ Screenshots use reduced motion to show the settled page. To inspect motion, run 
 A real Lona product screenshot is the most useful next asset, ideally an anonymized 1440px-wide strategy or backtest view. The current design uses the verified user count rather than inventing a product screen.
 
 Repository renaming, merging and production deployment remain on hold.
+
+## Personal-profile content update
+
+At Alex’s request, the Products heading, identity-wallet project, homepage writing section, and consulting-style close were removed. The project heading is now Open source projects. Outside the keyboard closes the page with five personal events; the race-source notes distinguish chip, overall and published finish times. Parity and GIRT now use official logos. The local build validates 53 HTML pages and 830 internal references; the updated rendered Hallmark sweep has no Floor or Reflex findings.

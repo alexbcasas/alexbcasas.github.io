@@ -40,7 +40,6 @@
     "company": "Parity Technologies",
     "role": "Polkadot Support Engineer",
     "context": "Polkadot ecosystem",
-    "mark": "∥",
     "url": "https://www.parity.io/",
     "description": "Supported teams building on Polkadot. Built tooling and proof of concepts, contributed technical documentation, ran workshops and mentored developers at hackathons.",
     "tags": [
@@ -49,7 +48,8 @@
       "Developer experience"
     ],
     "start": "2022-06-01",
-    "end": "2024-03-01"
+    "end": "2024-03-01",
+    "logo": "parity-mark.svg"
   },
   {
     "company": "Validated ID",
@@ -71,13 +71,14 @@
     "company": "GIRT Mobile",
     "role": "Software Engineer",
     "context": "Galway, Ireland",
-    "mark": "G",
     "description": "Built production mobile applications for credit unions and financial institutions in Ireland.",
     "tags": [
       "Mobile",
       "Financial services"
     ],
     "start": "2017-02-01",
-    "end": "2019-06-01"
+    "end": "2019-06-01",
+    "logo": "girt.png",
+    "url": "https://www.girtmobile.com/"
   }
 ]

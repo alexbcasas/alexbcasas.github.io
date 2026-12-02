@@ -31,7 +31,8 @@ The validator checks generated internal links, fragments, images, stylesheets, s
 - `data/work.json`: roles, descriptions, logos and dates. Dates use `YYYY-MM-DD`; month-only dates use the first day of that month. Set `current` for ongoing roles. Durations calculate in the browser. Unknown dates are omitted, rather than inferred.
 - `content/projects/`: project descriptions and ordering; `featured: true` includes a project on the homepage.
 - `content/talks/`: all talks, ordered by date. `externalLink` points to the recording or event.
-- `content/posts/`: Markdown articles, preserved at their existing URLs.
+- `data/races.json`: personal events and verified finish times for “Outside the keyboard”. Valencia is upcoming; completed results link to the official classifications. Source notes are in `docs/race-sources.md`.
+- `content/posts/`: legacy Markdown articles, preserved at their existing URLs. The landing page has no writing section or writing navigation item.
 
 Employment dates were verified against the supplied CV. The CV PDF and email are not included in the website source or published output. Pop CLI, Paseo and ink! appear as projects within R0GUE, rather than separate employers. LinkedIn is the site’s contact destination; the CV download and email buttons are hidden. The original request supplies Lona’s August 2026 start date and takes precedence over older material.
 
@@ -46,7 +47,7 @@ Product logos for Pop CLI, Paseo and ink! are sourced from https://www.r0gue.io/
 ## Optional assets to supply
 
 - A new portrait, if you want to replace the existing avatar.
-- Real screenshots for Lona, Pop CLI, Paseo, ink!, and the identity wallet. Current project visuals use official logos and verified facts; product screenshots are not simulated.
+- Real screenshots for Lona, Pop CLI, Paseo and ink!. Current project visuals use official logos and verified facts; product screenshots are not simulated.
 
 Employment dates and the original CV have been supplied. A separate Paseo employment date is unnecessary because it is a project within R0GUE.
 
@@ -55,3 +56,5 @@ Employment dates and the original CV have been supplied. A separate Paseo employ
 The landing page was redesigned using [Hallmark](https://github.com/Nutlope/hallmark), with a recorded before/after audit and independent hero and finish reviews. See [the review notes](docs/design-review.md) and [desktop](docs/screenshots/desktop.png) / [mobile](docs/screenshots/mobile.png) screenshots.
 
 Motion uses native CSS and a small IntersectionObserver fallback: staggered name entrance, scroll-linked project panels, and disclosure transitions. Reduced-motion preferences show the static end state; navigation and native accordions work without JavaScript. No animation framework is required.
+
+The current landing page is a personal profile: Work, Lona, Open source projects, Talks and workshops, and Outside the keyboard. The identity-wallet showcase and consulting-style closing section were removed at Alex’s request. Parity and GIRT use official company logo assets.

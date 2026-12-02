@@ -2,15 +2,15 @@
   <div class="project-visual"{{ if ne .Params.visual "lona" }} aria-hidden="true"{{ end }}>
     {{ if eq .Params.visual "lona" }}<div class="project-evidence"><p class="project-number">25,000+</p><p>registered Lona users</p></div>
     {{ else if .Params.logo }}<img src="{{ printf "images/brands/%s" .Params.logo | relURL }}" width="{{ if eq .Params.visual "ink" }}306{{ else }}212{{ end }}" height="{{ if eq .Params.visual "ink" }}152{{ else }}66{{ end }}" alt="" loading="lazy">
-    {{ else }}<p class="credential-type">DIDs<span>Verifiable Credentials</span></p>{{ end }}
+    {{ end }}
   </div>
   <div class="project-copy">
-    <div class="project-title">{{ if eq .Params.parent "R0GUE" }}<h4>{{ .Title }}</h4>{{ else }}<h3>{{ .Title }}</h3>{{ end }}<span>{{ if eq .Params.visual "lona" }}Tech Lead{{ else if eq .Params.visual "pop-cli" }}Co-creator{{ else if eq .Params.visual "paseo" }}Co-lead maintainer{{ else if eq .Params.visual "ink" }}Contributor{{ else }}Validated ID{{ end }}</span></div>
+    <div class="project-title">{{ if eq .Params.visual "lona" }}<h2 id="lona-title">{{ .Title }}</h2>{{ else }}<h3>{{ .Title }}</h3>{{ end }}<span>{{ if eq .Params.visual "lona" }}Tech Lead{{ else if eq .Params.visual "pop-cli" }}Co-creator{{ else if eq .Params.visual "paseo" }}Co-lead maintainer{{ else if eq .Params.visual "ink" }}Contributor{{ else }}{{ .Params.role }}{{ end }}</span></div>
     <p class="project-summary">{{ if eq .Params.visual "lona" }}Creating, backtesting and validating trading strategies. Leading engineering at Mindsight Ventures.
     {{ else if eq .Params.visual "pop-cli" }}Build, test and deploy Polkadot chains and smart contracts.
     {{ else if eq .Params.visual "paseo" }}Polkadot’s community testnet for chains, infrastructure and runtime upgrades.
     {{ else if eq .Params.visual "ink" }}Developer tooling, onboarding resources and ecosystem support for Rust smart contracts.
-    {{ else }}An SSI wallet for Android and iOS, built around decentralized identity.{{ end }}</p>
+    {{ else }}{{ .Description }}{{ end }}</p>
     <div class="tags">{{ range .Params.tags }}<span>{{ . }}</span>{{ end }}</div>
   </div>
 </a>

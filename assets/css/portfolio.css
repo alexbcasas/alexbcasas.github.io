@@ -1,5 +1,5 @@
 /* Hallmark · shape: personal work index · genre: modern-minimal · theme: brand · redesign: full · job: hire
- * paper: oklch(18% .009 133) · accent: oklch(90% .18 126) · display: Space Grotesk · body: DM Sans · hero: custom name masthead · nav: compact linked index · footer: direct LinkedIn contact · signature: Alex Bean at masthead scale, followed by the products he builds
+ * paper: oklch(18% .009 133) · accent: oklch(90% .18 126) · display: Space Grotesk · body: DM Sans · hero: custom name masthead · nav: compact linked index · footer: source link and back to top · signature: Alex Bean at masthead scale, followed by the products he builds
  * axes: dark/geometric-sans/cool · posture: Restrained · contrast: checked in browser · fold: checked at 1280x800 · Floor: 0 FAIL · Reflex: 0 open · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, generic slogans obscured Alex’s name; the name and actual work now carry the page */
 /* Hallmark · hero-review: ship · 1 recommendation · resolved: current Lona role is visible on mobile */
@@ -15,6 +15,8 @@
 /* Hallmark · dismissed 77 · the page contains six semantic sections plus the footer; the shared main wrapper is counted as a single section by the render heuristic */
 /* Hallmark · dismissed 25 · section-heading p is a one-sentence caption; its 28ch measure is within the stated exception */
 /* Hallmark · dropped "Strategy visualization · illustrative", "Less friction. More possibilities.", "A place to build before going live.", "Your identity. Your control." · 47c and 80 remove imitation product illustrations; every project and destination remains */
+/* Hallmark · dropped #writing, #contact, /posts/, /posts/weightsv2/, /posts/rpc/, /posts/rollback/ · the user requested removing the writing index and consulting close from the landing page */
+/* Hallmark · dropped "Products I’ve helped ship", "Identity wallet", "Writing about Polkadot", "Building a crypto product?", "Based in Barcelona." · user-requested content removals; personal race results replace the closing pitch */
 @import url('./tokens.css');
 @import url('./base.css');
 
@@ -118,17 +120,6 @@ nav a.active { color: var(--color-ink); text-decoration: underline; text-underli
 .entry-type, .entry time { font-size: var(--text-sm); color: var(--color-muted); }
 .entry-title { font-family: var(--font-display); font-size: var(--text-lg); line-height: 1.4; }
 .entry time { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.writing-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: var(--gap-columns); }
-.writing-card { display: flex; flex-direction: column; border-top: 1px solid var(--color-rule); padding-block: var(--space-lg); }
-.writing-card time { color: var(--color-muted); font-size: var(--text-sm); }
-.writing-card h3 { font-size: var(--text-title); margin-top: var(--space-lg); }
-.writing-card p { color: var(--color-muted); margin-top: var(--space-md); }
-.writing-card .text-link { margin-top: var(--space-lg); }
-.contact { padding-top: var(--section-gap); padding-bottom: var(--space-3xl); }
-.contact h2 { font-size: var(--text-display-s); max-width: 16ch; }
-.contact-bottom { display: flex; align-items: center; justify-content: space-between; gap: var(--space-xl); margin-top: var(--space-xl); }
-.contact-bottom > div { display: flex; gap: var(--space-lg); }
-.contact-bottom > .muted { font-size: var(--text-sm); }
 .site-footer { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); padding-block: var(--space-lg); border-top: 1px solid var(--color-rule); color: var(--color-muted); font-size: var(--text-sm); }
 .site-footer > a:first-child { color: var(--color-ink); font-family: var(--font-display); font-size: var(--text-lg); }
 .document { padding-block: var(--space-2xl) var(--section-gap); }
@@ -177,7 +168,6 @@ nav a.active { color: var(--color-ink); text-decoration: underline; text-underli
   .rogue-project-grid { grid-template-columns: minmax(0,1fr); }
   .section-heading { align-items: start; }
   .entry { grid-template-columns: 96px minmax(0,1fr) 80px; }
-  .writing-grid { grid-template-columns: minmax(0,1fr); gap: var(--space-lg); }
 }
 @media (max-width: 40rem) {
   :root { --gutter: 20px; --section-gap: 80px; --section-gap-s: 64px; --text-display: clamp(3.75rem,16vw,6.25rem); }
@@ -216,8 +206,6 @@ nav a.active { color: var(--color-ink); text-decoration: underline; text-underli
   .entry-type { grid-column: 1; grid-row: 1; font-size: var(--text-xs); }
   .entry-title { grid-column: 1 / -1; grid-row: 2; font-size: var(--text-md); }
   .entry time { grid-column: 2; grid-row: 1; font-size: var(--text-xs); }
-  .contact-bottom { align-items: start; flex-wrap: wrap; gap: var(--space-lg); }
-  .contact-bottom > .muted { width: 100%; }
   .site-footer { flex-wrap: wrap; font-size: var(--text-xs); }
   .site-footer > span { order: 3; width: 100%; }
   .site-footer > a:last-child { margin-left: auto; }
@@ -247,14 +235,8 @@ nav a.active { color: var(--color-ink); text-decoration: underline; text-underli
 .rogue-project-grid .project-copy { padding: 0; }
 .rogue-project-grid .project-copy .project-summary { max-width: 65ch; }
 .rogue-project-grid .tags { margin-top: var(--space-sm); }
-.identity-project { margin-top: var(--section-gap-s); }
-.identity-project .project-visual { background: var(--color-paper-3); color: var(--color-ink); }
-.credential-type { font-family: var(--font-display); font-size: var(--text-display-s); line-height: 1.15; }
-.credential-type span { display: block; font-size: var(--text-lg); line-height: 1.5; margin-top: var(--space-md); }
 .project-card:hover .project-title { text-decoration: underline; text-underline-offset: .3em; }
-.contact-link { font-family: var(--font-display); font-size: var(--text-title); line-height: 1.5; }
 .reading-time { display: inline-block; margin-left: var(--space-lg); }
-.writing-card > .text-link { font-size: var(--text-sm); }
 @media (max-width: 60rem) {
   .hero-note { display: flex; }
   .project-feature-grid .project-card { grid-template-columns: minmax(0,1fr); }
@@ -287,4 +269,31 @@ nav a.active { color: var(--color-ink); text-decoration: underline; text-underli
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
   .motion-ready .hero-name-piece:nth-child(2) { animation-delay: 60ms; }
+}
+
+.project-title h2 { font-size: var(--text-title); }
+.logo-girt-mobile img { width: 48px; height: auto; max-width: none; }
+.outside-section { padding-bottom: var(--space-3xl); }
+.race-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--color-rule); }
+.race-list > li { border-bottom: 1px solid var(--color-rule); }
+.race-entry { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,1fr) minmax(0,3fr); gap: var(--gap-columns); align-items: center; padding-block: var(--space-xl); color: var(--color-ink); }
+.race-name h3 { font-size: var(--text-title); }
+.race-name > span, .race-year { display: block; color: var(--color-muted); font-size: var(--text-sm); }
+.race-name > span { margin-top: var(--space-xs); }
+.race-year { font-variant-numeric: tabular-nums; }
+.race-result { text-align: right; }
+.race-result time { display: block; font-family: var(--font-display); font-size: var(--text-3xl); line-height: 1.15; font-variant-numeric: tabular-nums; letter-spacing: -.025em; }
+.race-result small { display: block; margin-top: var(--space-xs); font-size: var(--text-sm); color: var(--color-muted); }
+.race-coming { text-align: right; color: var(--color-accent); font-size: var(--text-md); }
+a.race-entry:hover { color: var(--color-ink); }
+a.race-entry:hover h3 { text-decoration: underline; text-underline-offset: .3em; }
+@media (max-width: 40rem) {
+  .logo-girt-mobile img { width: 40px; }
+  .race-entry { grid-template-columns: minmax(0,1fr) auto; gap: var(--space-md); padding-block: var(--space-lg); }
+  .race-name { grid-column: 1 / -1; }
+  .race-name h3 { font-size: var(--text-lg); }
+  .race-year { align-self: end; }
+  .race-result time { font-size: var(--text-2xl); }
+  .race-result small { font-size: var(--text-xs); }
+  .race-coming { font-size: var(--text-sm); }
 }
