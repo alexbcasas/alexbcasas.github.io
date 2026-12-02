@@ -1,14 +1,19 @@
 {{ define "content" }}
 <div class="shell">
   <section class="hero" aria-labelledby="hero-title">
-    <h1 id="hero-title"><span class="hero-name-piece">Alex</span> <span class="hero-name-piece">Bean.</span></h1>
-    <div class="hero-bottom">
-      <div class="hero-intro"><p class="hero-lead">Senior software engineer and technical founder building crypto products.</p>
+    <div class="hero-topline"><p>Senior software engineer & technical founder</p><p>Barcelona <time data-barcelona-time></time></p></div>
+    <div class="hero-stage">
+      <div class="hero-intro">
+        <h1 id="hero-title"><span class="hero-name-piece">Alex</span> <span class="hero-name-piece">Bean<span class="name-period">.</span></span></h1>
+        <p class="hero-lead">I build crypto products.<br>Rust & TypeScript.</p>
         <div class="social-links"><a class="button primary" href="{{ .Site.Data.profile.linkedin }}">LinkedIn</a><a class="button" href="{{ .Site.Data.profile.github }}">GitHub</a></div>
       </div>
-      <figure class="hero-note">{{ $portrait := (resources.Get "images/avatar.png").Resize "128x jpg q85" }}<img src="{{ $portrait.RelPermalink }}" width="64" height="64" alt="Alex Bean"><figcaption><span class="note-label">Currently building</span>Lona at Mindsight Ventures<br><span class="muted">25,000+ registered users.</span></figcaption></figure>
+      <figure class="hero-portrait" data-portrait>
+        <div class="portrait-field"><span class="portrait-spark" aria-hidden="true">✳</span>{{ $portrait := (resources.Get "images/avatar.png").Resize "640x jpg q85" }}<div class="portrait-print"><img src="{{ $portrait.RelPermalink }}" width="640" height="640" alt="Alex Bean" fetchpriority="high"></div></div>
+        <figcaption><span>Currently building</span><strong>Lona at Mindsight Ventures</strong><span>25,000+ registered users.</span></figcaption>
+      </figure>
     </div>
-    <div class="hero-footnote"><p>10+ years building software.<br>Rust and TypeScript.</p><p>Barcelona, Spain <time data-barcelona-time></time></p><a href="#work">Explore my work</a></div>
+    <div class="hero-footnote"><p>10+ years building software.</p><a href="#work">Explore my work</a></div>
   </section>
   <section id="work" class="section" aria-labelledby="work-title">
     <div class="section-heading"><h2 id="work-title">Work</h2><p>Trading products, developer tools and blockchain infrastructure.</p></div>

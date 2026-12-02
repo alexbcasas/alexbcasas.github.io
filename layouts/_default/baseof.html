@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#121411">
+  <meta name="theme-color" content="#191816">
   <title>{{ block "title" . }}{{ if not .IsHome }}{{ .Title }} · {{ end }}Alex Bean · Engineer & Founder{{ end }}</title>
   <meta name="description" content="{{ .Description | default .Site.Params.description }}">
   <link rel="canonical" href="{{ .Permalink }}">
@@ -14,7 +14,7 @@
   <meta property="og:image" content="{{ "images/avatar.png" | absURL }}">
   <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
   <link rel="apple-touch-icon" href="{{ "icon-192x192.png" | relURL }}">
-  <link rel="preload" href="{{ "fonts/space-grotesk-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ "fonts/bricolage-grotesque-bold.ttf" | relURL }}" as="font" type="font/ttf" crossorigin>
   {{ $rules := resources.Get "css/portfolio.css" }}
   {{ $rules = resources.FromString "css/rules.css" (replaceRE `(?m)^@import[^;]+;\s*` "" $rules.Content) }}
   {{ $css := slice (resources.Get "css/tokens.css") (resources.Get "css/base.css") $rules | resources.Concat "css/portfolio.css" | minify | fingerprint }}

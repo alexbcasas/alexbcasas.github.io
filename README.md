@@ -40,7 +40,7 @@ Employment dates were verified against the supplied CV. The CV PDF and email are
 
 Push to `master` to run the existing GitHub Pages workflow, or trigger it manually. Its `configure-pages` result overrides `baseURL`, so a repository rename or custom domain uses GitHub’s current Pages configuration. Also update `baseURL` in `hugo.toml` to keep local builds consistent. No custom domain is configured and `static/CNAME` has been removed.
 
-Typography is self-hosted DM Sans and Space Grotesk, distributed under the licenses in `static/fonts/`. Article screenshots and company icons are local assets. The trading chart is an illustrative graphic, not performance data.
+Typography is self-hosted DM Sans and Bricolage Grotesque. Font licenses are kept in `static/fonts/` and `docs/licenses/`. The current direction uses a warm charcoal/orange palette, stacked name, real portrait, project selector and contrasting race-results board. Company icons are local assets.
 
 Product logos for Pop CLI, Paseo and ink! are sourced from https://www.r0gue.io/products and stored in `static/images/brands/`.
 

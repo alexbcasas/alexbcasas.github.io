@@ -54,3 +54,9 @@ Writing's three articles now live outside Hugo under `docs/archive/writing/`; th
 Removed the standalone Lona showcase from the shared collection, including its 25,000-user panel and product copy. The current role remains in Work and the hero. Added a sliding active-project rail, directional project transitions, horizontal touch selection, staggered scroll entrances and hover/focus feedback for work, talks and race rows. Motion stays optional; no hover-only content or auto-playing project carousel.
 
 The verification harness serves generated files through browser request interception, with no project server. It checks the removed showcase, the active rail position, a horizontal touch gesture, keyboard selection, seven widths, reduced motion and disabled JavaScript, in addition to the prior route and navigation checks.
+
+## Studio poster redesign
+
+Alex requested a different design with more life. Rebuilt the landing composition around a stacked name, warm charcoal/orange palette, self-hosted Bricolage Grotesque display font and a prominent real portrait on a tilted print frame. Work becomes a compact two-column chronology on desktop. Projects use a split stage; race results close on a contrasting cream board. Hero entrances and portrait hover feedback join the existing scroll reveals and keyboard/touch project selection. No Writing, wallet showcase, Lona product section or consulting close has returned.
+
+Validated generated HTML without launching a server: 43 HTML pages, 662 local references; interaction checks at seven widths, including keyboard, touch gestures, reduced motion and disabled JavaScript, pass. Captures wait for responsive layout to settle and show the actual 375px mobile page. The 82KB display font is self-hosted with its SIL Open Font License.

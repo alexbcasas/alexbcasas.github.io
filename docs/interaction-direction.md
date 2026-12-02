@@ -34,3 +34,7 @@ Keep the name and current introduction. Keep the primary action LinkedIn. Do not
 - Native work disclosures remain keyboard operable; supported browsers animate their height.
 - Result links explicitly identify their destination.
 - Reduced-motion preference removes transitions. Content does not depend on animation, hover or motion support.
+
+## New visual direction requested by Alex
+
+Vibe: studio poster. A Barcelona print workshop meets a race start line. Warm near-black, burnt orange, cream type. Confidence and energy, without fake terminals, invented product screens or sales copy. Bricolage Grotesque adds a wider, expressive name; DM Sans keeps descriptions quiet. Hero: stacked name beside a prominent real portrait on an orange field. Project selection becomes a split-color stage; work stays a compact chronology; race results become a distinct board. Motion: staggered entrances, directional project changes, a moving selection rail and a portrait frame that responds on hover. Keep motion finite and reduced-motion behavior complete. Original brand assets and all agreed content removals remain.
