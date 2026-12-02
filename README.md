@@ -32,7 +32,7 @@ The validator checks generated internal links, fragments, images, stylesheets, s
 - `content/projects/`: project descriptions and ordering; `featured: true` includes a project on the homepage.
 - `content/talks/`: all talks, ordered by date. `externalLink` points to the recording or event.
 - `data/races.json`: personal events and verified finish times for “Outside the keyboard”. Valencia is upcoming; completed results link to the official classifications. Source notes are in `docs/race-sources.md`.
-- `content/posts/`: legacy Markdown articles, preserved at their existing URLs. The landing page has no writing section or writing navigation item.
+- `docs/archive/writing/`: original articles preserved as Markdown outside Hugo. Writing and its article routes are no longer generated.
 
 Employment dates were verified against the supplied CV. The CV PDF and email are not included in the website source or published output. Pop CLI, Paseo and ink! appear as projects within R0GUE, rather than separate employers. LinkedIn is the site’s contact destination; the CV download and email buttons are hidden. The original request supplies Lona’s August 2026 start date and takes precedence over older material.
 
@@ -58,3 +58,5 @@ The landing page was redesigned using [Hallmark](https://github.com/Nutlope/hall
 Motion uses native CSS and a small IntersectionObserver fallback: staggered name entrance, scroll-linked project panels, and disclosure transitions. Reduced-motion preferences show the static end state; navigation and native accordions work without JavaScript. No animation framework is required.
 
 The current landing page is a personal profile: Work, Lona, Open source projects, Talks and workshops, and Outside the keyboard. The identity-wallet showcase and consulting-style closing section were removed at Alex’s request. Parity and GIRT use official company logo assets.
+
+Project selection supports touch, click and Left/Right/Home/End keys. With JavaScript disabled, all projects remain visible. Sticky navigation tracks the current section and page progress. Reduced motion keeps the same content and controls without transitions. See `docs/interaction-direction.md` for the requested landing-page-design skill application.

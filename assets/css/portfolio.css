@@ -13,6 +13,7 @@
 /* Hallmark · dropped "Trading ideas, put to the test.", "Your identity. In your hands.", "Tools for the people building on Polkadot.", "Less setup. More building.", "A proving ground for Polkadot.", "Rust smart contracts, from code to builders." · 19 and 69 replace promotional project slogans with the existing product facts */
 /* Hallmark · dropped "6min", "8min", "3min" · 63 removes redundant reading-time metadata from the index; article pages retain it */
 /* Hallmark · dismissed 77 · the page contains six semantic sections plus the footer; the shared main wrapper is counted as a single section by the render heuristic */
+/* Hallmark · dismissed F4 · project tabs have no filled background; their only active marker is a 2px underline. LinkedIn remains the only filled primary action, verified in browser. */
 /* Hallmark · dismissed 25 · section-heading p is a one-sentence caption; its 28ch measure is within the stated exception */
 /* Hallmark · dropped "Strategy visualization · illustrative", "Less friction. More possibilities.", "A place to build before going live.", "Your identity. Your control." · 47c and 80 remove imitation product illustrations; every project and destination remains */
 /* Hallmark · dropped #writing, #contact, /posts/, /posts/weightsv2/, /posts/rpc/, /posts/rollback/ · the user requested removing the writing index and consulting close from the landing page */
@@ -297,3 +298,51 @@ a.race-entry:hover h3 { text-decoration: underline; text-underline-offset: .3em;
   .race-result small { font-size: var(--text-xs); }
   .race-coming { font-size: var(--text-sm); }
 }
+
+/* Landing-page-design: one project at a time, native disclosures and visible navigation feedback. */
+.site-header { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: var(--color-paper); border-bottom: 1px solid var(--color-rule); }
+.page-progress { display: none; position: fixed; inset: 0 0 auto; height: 0; border-top: 2px solid var(--color-accent); z-index: calc(var(--z-sticky-nav) + 1); transform: scaleX(0); transform-origin: left; pointer-events: none; }
+.motion-ready .page-progress { display: block; }
+.project-panel:last-child .project-card { border-bottom: 1px solid var(--color-rule); }
+.project-panel:not(:last-child) .project-card { border-bottom: 0; }
+.project-tabs { display: flex; gap: var(--space-xl); border-bottom: 1px solid var(--color-rule); margin-bottom: var(--space-xl); }
+.project-tabs button { position: relative; border: 0; padding: var(--space-sm) 0 var(--space-lg); background: none; color: var(--color-muted); font-family: var(--font-display); font-size: var(--text-title); cursor: pointer; }
+.project-tabs button::after { content: ''; position: absolute; inset: auto 0 -1px; height: 2px; background: var(--color-accent); transform: scaleX(0); transform-origin: left; }
+.project-tabs button[aria-selected='true'] { color: var(--color-ink); }
+.project-tabs button[aria-selected='true']::after { transform: scaleX(1); }
+.project-tabs button:hover { color: var(--color-accent); }
+.is-interactive .rogue-project-grid { min-height: 340px; }
+.is-interactive .project-card { grid-template-columns: minmax(0,1fr) minmax(0,1fr); padding: 0; border: 0; gap: var(--space-2xl); }
+.is-interactive .project-panel .project-card { border: 0; }
+.is-interactive .project-visual { min-height: 320px; }
+.is-interactive .project-visual img { max-width: 80%; max-height: 144px; }
+.race-source { display: inline-block; margin-left: var(--space-md); text-decoration: underline; text-underline-offset: .3em; }
+.race-entry:is(:hover, :focus-visible) .race-source { color: var(--color-accent); }
+@media (prefers-reduced-motion: no-preference) {
+  .project-tabs button::after { transition: transform var(--dur-short) var(--ease-out); }
+  .hero-note img { transition: filter var(--dur-long) var(--ease-out); }
+}
+@media (hover: hover) and (pointer: fine) {
+  .hero-note:hover img { filter: grayscale(0); }
+}
+@supports (interpolate-size: allow-keywords) {
+  @media (prefers-reduced-motion: no-preference) {
+    .work-item { interpolate-size: allow-keywords; }
+    .work-item::details-content { block-size: 0; overflow: clip; transition: block-size var(--dur-long) var(--ease-out), content-visibility var(--dur-long) allow-discrete; }
+    .work-item[open]::details-content { block-size: auto; }
+  }
+}
+@media (max-width: 60rem) {
+  .is-interactive .project-card { gap: var(--space-xl); }
+  .is-interactive .project-visual { min-height: 260px; }
+}
+@media (max-width: 40rem) {
+  .project-tabs { justify-content: space-between; gap: var(--space-md); }
+  .project-tabs button { min-height: 48px; font-size: var(--text-lg); }
+  .is-interactive .project-card { grid-template-columns: minmax(0,1fr); gap: var(--space-lg); }
+  .is-interactive .project-visual { min-height: 200px; }
+  .is-interactive .project-visual img { max-width: 65%; max-height: 100px; }
+  .is-interactive .rogue-project-grid { min-height: 400px; }
+}
+
+.is-interactive .project-visual { animation: none; }

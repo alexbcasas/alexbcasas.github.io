@@ -42,3 +42,9 @@ Repository renaming, merging and production deployment remain on hold.
 ## Personal-profile content update
 
 At Alex’s request, the Products heading, identity-wallet project, homepage writing section, and consulting-style close were removed. The project heading is now Open source projects. Outside the keyboard closes the page with five personal events; the race-source notes distinguish chip, overall and published finish times. Parity and GIRT now use official logos. The local build validates 53 HTML pages and 830 internal references; the updated rendered Hallmark sweep has no Floor or Reflex findings.
+
+## Interaction pass and complete Writing removal
+
+Applied the user-requested landing-page-design skill to the existing personal-site brief; see [interaction direction](interaction-direction.md). The open source section now has an accessible project selector with keyboard navigation and a static no-JavaScript fallback. The header stays visible and shows scroll progress and the current section. Native work disclosures animate height where supported. Race links explicitly say View result.
+
+Writing's three articles now live outside Hugo under `docs/archive/writing/`; their old routes and the Writing index no longer exist. The remaining wallet wording was removed from employer descriptions without deleting the employer history. Browser checks cover all removed routes, seven widths (320–1920px), pointer and keyboard selection, native disclosures, sticky navigation, progress, reduced motion and disabled JavaScript. All pass. The current build checks 43 HTML pages and 661 local references.

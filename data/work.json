@@ -58,7 +58,7 @@
     "mark": "V",
     "logo": "validated-id.png",
     "url": "https://www.validatedid.com/",
-    "description": "Built an SSI identity wallet for Android and iOS with React Native and Node.js. Worked with DIDs and Verifiable Credentials, including EBSI and DIF standards.",
+    "description": "Built mobile identity applications with React Native and Node.js. Worked with DIDs and Verifiable Credentials, including EBSI and DIF standards.",
     "tags": [
       "React Native",
       "Node.js",

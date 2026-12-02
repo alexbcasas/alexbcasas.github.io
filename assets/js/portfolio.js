@@ -16,19 +16,73 @@
     const years = Math.floor(months / 12), rest = months % 12;
     el.textContent = [years ? `${years} ${years === 1 ? 'year' : 'years'}` : '', rest ? `${rest} ${rest === 1 ? 'month' : 'months'}` : ''].filter(Boolean).join(' ') || 'Less than a month';
   });
-  if ('IntersectionObserver' in window) {
-    const nav = [...document.querySelectorAll('nav a')];
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          nav.forEach(link => link.classList.toggle('active', new URL(link.href).hash === `#${entry.target.id}`));
-        }
-      });
-    }, { rootMargin: '-15% 0px -65% 0px' });
-    document.querySelectorAll('.hero, section[id]').forEach(section => observer.observe(section));
-  }
-
   const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
+  const nav = [...document.querySelectorAll('nav a')];
+  const sections = [...document.querySelectorAll('.hero, section[id]')];
+  const progress = document.querySelector('.page-progress');
+  let framePending = false;
+  const updatePosition = () => {
+    framePending = false;
+    const distance = document.documentElement.scrollHeight - innerHeight;
+    if (progress) progress.style.transform = `scaleX(${distance > 0 ? Math.min(1, Math.max(0, scrollY / distance)) : 0})`;
+    const current = sections.filter(section => section.getBoundingClientRect().top <= innerHeight * .35).at(-1);
+    nav.forEach(link => {
+      const active = Boolean(current?.id && new URL(link.href).hash === `#${current.id}`);
+      link.classList.toggle('active', active);
+      if (active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  };
+  const queuePosition = () => {
+    if (framePending) return;
+    framePending = true;
+    requestAnimationFrame(updatePosition);
+  };
+  addEventListener('scroll', queuePosition, { passive: true });
+  addEventListener('resize', queuePosition);
+  addEventListener('load', queuePosition);
+  document.addEventListener('toggle', queuePosition, true);
+  updatePosition();
+
+  document.querySelectorAll('[data-project-explorer]').forEach(explorer => {
+    const list = explorer.querySelector('[data-project-tabs]');
+    const tabs = [...list.querySelectorAll('button')];
+    const panels = [...explorer.querySelectorAll('[data-project-panel]')];
+    if (!tabs.length || tabs.length !== panels.length) return;
+    const select = (index, focus = false, animate = true) => {
+      tabs.forEach((tab, i) => {
+        tab.setAttribute('aria-selected', String(i === index));
+        tab.tabIndex = i === index ? 0 : -1;
+        panels[i].hidden = i !== index;
+      });
+      if (focus) tabs[index].focus();
+      if (animate && !motionPreference.matches) {
+        panels[index].getAnimations().forEach(animation => animation.cancel());
+        panels[index].animate([
+          { opacity: .3, transform: 'translateY(12px)' },
+          { opacity: 1, transform: 'none' }
+        ], { duration: 300, easing: 'cubic-bezier(.16, 1, .3, 1)' });
+      }
+      queuePosition();
+    };
+    list.setAttribute('role', 'tablist');
+    list.setAttribute('aria-orientation', 'horizontal');
+    tabs.forEach((tab, index) => {
+      tab.setAttribute('role', 'tab');
+      panels[index].setAttribute('role', 'tabpanel');
+      panels[index].setAttribute('aria-labelledby', tab.id);
+      tab.addEventListener('click', () => select(index));
+      tab.addEventListener('keydown', event => {
+        const keys = { ArrowRight: (index + 1) % tabs.length, ArrowLeft: (index + tabs.length - 1) % tabs.length, Home: 0, End: tabs.length - 1 };
+        if (!(event.key in keys)) return;
+        event.preventDefault();
+        select(keys[event.key], true);
+      });
+    });
+    explorer.classList.add('is-interactive');
+    list.hidden = false;
+    select(0, false, false);
+  });
   if ('IntersectionObserver' in window && !CSS.supports('animation-timeline: view()')) {
     const panels = new IntersectionObserver(entries => {
       entries.forEach(entry => {
